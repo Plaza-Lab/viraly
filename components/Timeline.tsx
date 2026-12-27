@@ -2,7 +2,7 @@ import { Fragment } from "react";
 import { daysBetween, gapLabel, type Impact, type Step, type Verdict } from "@/lib/impact";
 import type { Event } from "@/lib/schema";
 import { SOURCE_NAMES, isBareRelease, isMaintenanceRelease, rowLabel } from "@/lib/channels";
-import { displayTitle } from "@/lib/display";
+import { decodeEntities, displayTitle } from "@/lib/display";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -43,7 +43,7 @@ function Action({ event }: { event: Event }) {
       <li className="text-xs text-[var(--color-muted)]">
         <a
           href={event.url}
-        title={event.title}
+        title={decodeEntities(event.title)}
           target="_blank"
           rel="noreferrer noopener"
           className="decoration-[var(--color-line)] underline-offset-4 hover:underline"
@@ -59,7 +59,7 @@ function Action({ event }: { event: Event }) {
     <li>
       <a
         href={event.url}
-        title={event.title}
+        title={decodeEntities(event.title)}
         target="_blank"
         rel="noreferrer noopener"
         className="font-medium decoration-[var(--color-line)] underline-offset-4 hover:underline hover:decoration-[var(--color-ink)]"

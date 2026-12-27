@@ -1,7 +1,7 @@
 import type { Event, Metric } from "@/lib/schema";
 import type { Step } from "@/lib/impact";
 import { roleOf } from "@/lib/channels";
-import { displayTitle } from "@/lib/display";
+import { decodeEntities, displayTitle } from "@/lib/display";
 import { fmtInt, longDate, monthYear } from "@/lib/text";
 import { VERDICT, rate } from "./Timeline";
 import { compact, niceStep, tangents } from "@/lib/curve";
@@ -232,7 +232,7 @@ export function GrowthChart({
                     href={s.events[0].url}
                     target="_blank"
                     rel="noreferrer noopener"
-                    title={s.events[0].title}
+                    title={decodeEntities(s.events[0].title)}
                     className="underline-offset-4 hover:underline"
                   >
                     {displayTitle(s.events[0])}

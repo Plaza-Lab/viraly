@@ -1,6 +1,6 @@
 import type { Report } from "@/lib/report";
 import { CHANNELS, FAMILY_COLORS } from "@/lib/channels";
-import { displayTitle } from "@/lib/display";
+import { decodeEntities, displayTitle } from "@/lib/display";
 import { buildPlays, type Play, type Stage } from "@/lib/story";
 import { clip, longDate } from "@/lib/text";
 
@@ -90,7 +90,7 @@ function PlayCard({ play, n }: { play: Play; n: number }) {
               href={play.example.url}
               target="_blank"
               rel="noreferrer noopener"
-              title={play.example.title}
+              title={decodeEntities(play.example.title)}
               className="mt-1.5 block text-[var(--color-muted)] underline decoration-[var(--color-line-strong)] underline-offset-[3px] hover:text-[var(--color-ink)]"
             >
               e.g. {clip(displayTitle(play.example), 72)} · {longDate(play.example.date)}

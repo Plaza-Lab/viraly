@@ -1,7 +1,7 @@
 import type { ChannelRow, Report } from "@/lib/report";
 import type { Event } from "@/lib/schema";
 import { CHANNELS, FAMILIES, FAMILY_COLORS, SOURCE_NAMES, isMaintenanceRelease, type Family } from "@/lib/channels";
-import { displayTitle } from "@/lib/display";
+import { decodeEntities, displayTitle } from "@/lib/display";
 import { LANE_ORDER, channelEvents, growthLine } from "@/lib/story";
 import { longDate } from "@/lib/text";
 import { FamilyTabs } from "./FamilyTabs";
@@ -37,7 +37,7 @@ function Receipt({ e }: { e: Event }) {
       href={e.url}
       target="_blank"
       rel="noreferrer noopener"
-      title={e.title}
+      title={decodeEntities(e.title)}
       className="group/r block rounded-xl border border-[var(--color-line)] bg-[var(--color-paper)] p-3.5 transition hover:border-[var(--color-line-strong)] hover:bg-white"
     >
       <div className="flex items-center justify-between gap-3 font-mono text-[10.5px] uppercase tracking-wider text-[var(--color-subtle)]">
@@ -85,7 +85,7 @@ function Card({ row, events }: { row: ChannelRow; events: Event[] }) {
               {[...events].reverse().map((e, i) => (
                 <li key={i} className="flex gap-3 text-xs">
                   <span className="w-[5.5rem] shrink-0 tabular-nums text-[var(--color-muted)]">{longDate(e.date)}</span>
-                  <a href={e.url} target="_blank" rel="noreferrer noopener" title={e.title} className="underline-offset-4 hover:underline">
+                  <a href={e.url} target="_blank" rel="noreferrer noopener" title={decodeEntities(e.title)} className="underline-offset-4 hover:underline">
                     {displayTitle(e)}
                   </a>
                 </li>
