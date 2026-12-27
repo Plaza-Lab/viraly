@@ -26,6 +26,8 @@ npm test               # offline eval suite — zero network, zero infra
 npm run test:db        # limiter tests; needs Postgres
 npm run record         # refresh fixtures from live APIs (deliberate, rate-limited)
 npm run golden         # regenerate expected output — only when that IS the intent
+npm run batch -- <ios_id> …   # queue crawls by store id (resolve + check the developer first)
+npm run publish        # write finished, unwithheld crawls to published/ — the report library
 npm run typecheck && npm run build
 ```
 
@@ -134,6 +136,14 @@ not a rewrite.
   across ten archived captures, all named "Cal AI" — read by handle, its followers "fell" from 3,221
   to 6. Lock to the numeric account id (`lib/sources/tiktok.ts`), and treat a login wall as
   unreadable, never as zero. Seven of those ten captures were walls or empty stubs.
+- **Port 5433 may belong to another project.** If the worker gets "password authentication failed
+  for user viraly", something else owns 5433 — on this machine another project's Postgres did.
+  Run viraly's own container on a free port with the existing `viraly_pgdata` volume and set
+  `DATABASE_URL=postgres://viraly:viraly@localhost:5434/viraly` for the worker and scripts.
+- **Published reports are rows, not reports.** `published/<slug>.json` holds a finished crawl's
+  identity, events, metrics and coverage; `lib/library.ts` rebuilds each report at build time. A
+  reading-logic change therefore reaches every published report on the next build — and a report
+  that starts failing its checks drops out of the library until fixed.
 - `npm run record` is incremental — it skips URLs already in the manifest. Use `--force` to redo all,
   and think twice: that is 24 archive.org fetches. Enumeration is cache-first: the six indexes it
   reads to decide what to sample come off disk when already recorded, so adding one fixture no

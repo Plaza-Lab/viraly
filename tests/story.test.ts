@@ -131,3 +131,11 @@ describe("plays — what a reader could copy", () => {
     for (const t of storyText(report)) assert.doesNotMatch(t, CAUSAL, t);
   });
 });
+
+describe("titles as a reader sees them", () => {
+  test("HTML entities from page titles are decoded, never shown raw", async () => {
+    const { decodeEntities } = await import("../lib/display.ts");
+    assert.equal(decodeEntities("We Don&#x27;t Need &amp; &#39;x&#39; &quot;y&quot;"), `We Don't Need & 'x' "y"`);
+    assert.equal(decodeEntities("no entities"), "no entities");
+  });
+});

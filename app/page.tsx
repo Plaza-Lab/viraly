@@ -6,6 +6,8 @@ import { StatStrip } from "@/components/StatStrip";
 import { Answer } from "@/components/Answer";
 import { GrowthChart } from "@/components/GrowthChart";
 import { DEMO } from "@/lib/demo";
+import { ReportCard } from "@/components/ReportCard";
+import { cardOf, loadLibrary } from "@/lib/library";
 import type { SourceId } from "@/lib/schema";
 
 /**
@@ -55,6 +57,10 @@ const DELIVERS = [
 
 export default function Home() {
   const { app, brief, events, metrics, coverage, span, recorded_at } = DEMO;
+  // Fastest recent growth first: the reports most worth opening lead the gallery.
+  const library = loadLibrary()
+    .map(cardOf)
+    .sort((a, b) => (b.multiple ?? -1) - (a.multiple ?? -1));
 
   const bySource = new Map<string, number>();
   for (const e of events) bySource.set(e.source, (bySource.get(e.source) ?? 0) + 1);
@@ -114,6 +120,32 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ---- the library: real reports, the way a gallery shows its work ---- */}
+      {library.length > 0 && (
+        <section className="border-b border-[var(--color-line)] bg-white">
+          <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div className="max-w-2xl">
+                <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">How {library.length} apps got their users</h2>
+                <p className="mt-3 text-[var(--color-muted)]">
+                  Published reports, rebuilt from public evidence. Open one to see every move, dated and linked.
+                </p>
+              </div>
+              <Link href="/reports" className="rounded-lg border border-[var(--color-line)] px-4 py-2 text-sm font-medium hover:bg-[var(--color-paper)]">
+                Browse all reports →
+              </Link>
+            </div>
+            <ul className="mt-10 grid gap-x-5 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+              {library.slice(0, 6).map((c) => (
+                <li key={c.slug} className="flex">
+                  <ReportCard card={c} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* ---- the worked example -------------------------------------------- */}
       <section id="example" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">

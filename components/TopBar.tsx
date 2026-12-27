@@ -1,6 +1,6 @@
 import Link from "next/link";
 
-/** The product's top bar: wordmark home, the example report, compare, and a way to start one. */
+/** The product's top bar: wordmark home, the report library, compare, and a way to start one. */
 export function TopBar() {
   return (
     <header className="border-b border-[var(--color-line)] bg-white">
@@ -10,8 +10,8 @@ export function TopBar() {
           viraly
         </Link>
         <nav className="flex items-center gap-1 text-[13px] font-medium">
-          <Link href="/r/habitkit" className="rounded-md px-3 py-1.5 text-[var(--color-muted)] hover:bg-[var(--color-paper)] hover:text-[var(--color-ink)]">
-            Example
+          <Link href="/reports" className="rounded-md px-3 py-1.5 text-[var(--color-muted)] hover:bg-[var(--color-paper)] hover:text-[var(--color-ink)]">
+            Reports
           </Link>
           <Link href="/compare" className="rounded-md px-3 py-1.5 text-[var(--color-muted)] hover:bg-[var(--color-paper)] hover:text-[var(--color-ink)]">
             Compare

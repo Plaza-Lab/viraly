@@ -95,9 +95,13 @@ export function GrowthStory({ report }: { report: Report }) {
     hasCurve && launch && Math.abs(Date.parse(launch) - points[0].t) < 45 * 86_400_000 ? "Before launch" : "No snapshot yet";
 
   const i = report.insights;
+  const earlyIsLaunch =
+    !!launch && !!i.growth_windows?.early && Math.abs(Date.parse(i.growth_windows.early.from) - Date.parse(launch)) < 45 * 86_400_000;
   const windows = hasCurve && i.growth_windows
     ? [
-        { w: i.growth_windows.early, rate: i.growth_early, name: "first year" },
+        // "First year" only when the early window really starts at launch; otherwise it is just the
+        // earliest stretch we have (Opal's snapshots begin four years after it launched).
+        { w: i.growth_windows.early, rate: i.growth_early, name: earlyIsLaunch ? "first year" : "earliest data" },
         { w: i.growth_windows.recent, rate: i.growth_recent, name: "lately" },
       ].filter((g) => g.w && g.rate !== null)
     : [];

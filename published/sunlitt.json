@@ -1,0 +1,274 @@
+{
+ "recorded_at": "2026-12-27",
+ "app": {
+  "ios_id": "1628751457",
+  "name": "Sunlitt: Sun Tracker & Seeker",
+  "domain": "flippinghues.com",
+  "play_id": "eu.sun.litt",
+  "play_id_source": "ios bundle id (guess)",
+  "developer": "Flipping Hues Srls",
+  "released": "2022-06-12",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/3d/4a/253d4a4c-a91e-1060-f71a-b7546b058c4c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457",
+  "handles": {
+   "linkedin": "flippinghues",
+   "instagram": "flippinghues.apps"
+  }
+ },
+ "events": [
+  {
+   "date": "2022-06-12",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "Flipping Hues Srls",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-10",
+   "kind": "product_change",
+   "title": "Domain flippinghues.com registered",
+   "source": "rdap",
+   "by": null,
+   "by_founder": true,
+   "url": "https://rdap.org/domain/flippinghues.com",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-23",
+   "kind": "product_change",
+   "title": "First archived: “Out of this world apps.”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250123195849/https://www.flippinghues.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-03-21",
+   "kind": "product_change",
+   "title": "Positioning changed to: “F l i p p i n g H u e s w e c r e a t e o u t - o f - t h i s - w o r l d a p p…”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250321065803/https://www.flippinghues.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "product_change",
+   "title": "Version 4.11.4 released",
+   "source": "itunes",
+   "by": "Flipping Hues Srls",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2025-01-23",
+   "metric": "site_pages",
+   "value": 1,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-03-06",
+   "metric": "site_pages",
+   "value": 2,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-05-14",
+   "metric": "site_pages",
+   "value": 6,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-09-19",
+   "metric": "site_pages",
+   "value": 7,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-10-08",
+   "metric": "site_pages",
+   "value": 11,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-11-18",
+   "metric": "site_pages",
+   "value": 18,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2025-12-06",
+   "metric": "site_pages",
+   "value": 19,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-01-25",
+   "metric": "site_pages",
+   "value": 20,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-02-17",
+   "metric": "site_pages",
+   "value": 21,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-03-17",
+   "metric": "site_pages",
+   "value": 23,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-05-04",
+   "metric": "ios_rating_count",
+   "value": 637,
+   "url": "https://web.archive.org/web/20260504034404/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-05-04",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260504034404/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-05-20",
+   "metric": "site_pages",
+   "value": 24,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-06-01",
+   "metric": "ios_rating_count",
+   "value": 660,
+   "url": "https://web.archive.org/web/20260601100921/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-06-01",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260601100921/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-06-15",
+   "metric": "site_pages",
+   "value": 29,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-07-01",
+   "metric": "ios_rating_count",
+   "value": 691,
+   "url": "https://web.archive.org/web/20260701065426/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-07-01",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260701065426/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-07-22",
+   "metric": "site_pages",
+   "value": 31,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_count",
+   "value": 724,
+   "url": "https://web.archive.org/web/20260801025227/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260801025227/https://apps.apple.com/us/app/sunlitt-sun-tracker-seeker/id1628751457"
+  },
+  {
+   "date": "2026-08-17",
+   "metric": "site_pages",
+   "value": 32,
+   "url": "https://web.archive.org/web/*/flippinghues.com*"
+  },
+  {
+   "date": "2026-12-27",
+   "metric": "ios_rating_count",
+   "value": 844,
+   "url": "https://itunes.apple.com/lookup?id=1628751457&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "partial",
+   "note": "9 captures, sampled 9, 4 rating points, 4 releases seen (0 feature releases shown), 0 captures with a legible price catalogue, 5 unreachable · 0/5 cached"
+  },
+  {
+   "source": "blog",
+   "status": "partial",
+   "note": "7 posts in sitemap, 0 dated, 7 undated (skipped) · 0/8 cached"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "empty",
+   "note": "no HN submissions mention flippinghues.com · 0/1 cached"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "blocked",
+   "note": "no Play listing at \"eu.sun.litt\" (404) — the package id is inferred from the iOS bundle id and may be wrong"
+  },
+  {
+   "source": "podcast",
+   "status": "empty",
+   "note": "0 search hits, 0 mention \"flippinghues\" · 0/1 cached"
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "note": "registered 2025-01-10 · 0/1 cached"
+  },
+  {
+   "source": "structure",
+   "status": "empty",
+   "note": "37 archived URLs, 33 pages, 0 structural events, 0/15 live pages now 404 · 1/17 cached"
+  },
+  {
+   "source": "tiktok",
+   "status": "blocked",
+   "note": "no tiktok handle resolved"
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "note": "16 captures, sampled 16, 2 positioning changes · 0/17 cached"
+  }
+ ]
+}

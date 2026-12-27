@@ -1,0 +1,550 @@
+{
+ "recorded_at": "2026-12-27",
+ "app": {
+  "ios_id": "1194023242",
+  "name": "Daylio Journal - Mood Tracker",
+  "domain": "daylio.net",
+  "play_id": "net.daylio",
+  "play_id_source": "assetlinks.json",
+  "developer": "Relaxio s.r.o.",
+  "released": "2017-01-25",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/67/99/57679943-1c4d-26e8-a2f5-111123f291c8/AppIcon-green-new-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242",
+  "handles": {
+   "x": "hellodaylio",
+   "instagram": "hellodaylio"
+  }
+ },
+ "events": [
+  {
+   "date": "2015-08-25",
+   "kind": "product_change",
+   "title": "Domain daylio.net registered",
+   "source": "rdap",
+   "by": null,
+   "by_founder": true,
+   "url": "https://rdap.org/domain/daylio.net",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2017-01-25",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "Relaxio s.r.o.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2018-09-17",
+   "kind": "earned_media",
+   "title": "The Better Show: Better Bite - Mood Tracking with Daylio",
+   "source": "podcast",
+   "by": "The Better Show",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/better-bite-mood-tracking-with-daylio/id1296133853?i=1000419899500&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2020-05-20",
+   "kind": "product_change",
+   "title": "First archived: “Daylio &#x2d; Journal, Diary and Mood Tracker”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20200520020250/https://daylio.net/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2020-06-13",
+   "kind": "earned_media",
+   "title": "eListy.cz: Daylio - evidence vytrvalosti",
+   "source": "podcast",
+   "by": "eListy.cz",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/daylio-evidence-vytrvalosti/id1633000785?i=1000568821617&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2020-06-16",
+   "kind": "product_change",
+   "title": "Published /wp-json/oembed/1.0/embed — since removed (404 today)",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/daylio.net/wp-json/oembed/1.0/embed",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2020-11-22",
+   "kind": "earned_media",
+   "title": "SLIM Entertainment Podcast: Season 1: Ep. 10: What’s on my iPhone? #productivityedition",
+   "source": "podcast",
+   "by": "SLIM Entertainment Podcast",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/season-1-ep-10-whats-on-my-iphone-productivityedition/id1531214516?i=1000499835770&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2021-01-26",
+   "kind": "own_content",
+   "title": "Published documentation or help",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/daylio.net*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2021-08-04",
+   "kind": "own_content",
+   "title": "Started publishing content (1 pages archived)",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/daylio.net*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2021-08-12",
+   "kind": "product_change",
+   "title": "Play installs passed 10,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20210812111349/https://play.google.com/store/apps/details?id=net.daylio",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2021-10-15",
+   "kind": "earned_media",
+   "title": "Structured Living: 6: Daylio Is Life (Pt 1)",
+   "source": "podcast",
+   "by": "Structured Living",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/6-daylio-is-life-pt-1/id1565552678?i=1000538668768&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2021-10-15",
+   "kind": "earned_media",
+   "title": "Structured Living: 6: Daylio Is Life (Pt 2)",
+   "source": "podcast",
+   "by": "Structured Living",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/6-daylio-is-life-pt-2/id1565552678?i=1000538668769&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-12-07",
+   "kind": "earned_media",
+   "title": "Eric Says Hi: December 7, 2022: Dallying with Daylio",
+   "source": "podcast",
+   "by": "Eric Says Hi",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/december-7-2022-dallying-with-daylio/id1657791430?i=1000589300590&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-08-03",
+   "kind": "earned_media",
+   "title": "GeekOrama: Épisode 375 GeekOrama - Hot Shot Racing & Roto Force | IC : Daylio",
+   "source": "podcast",
+   "by": "GeekOrama",
+   "by_founder": false,
+   "url": "https://podcasts.apple.com/us/podcast/%C3%A9pisode-375-geekorama-hot-shot-racing-roto-force-ic-daylio/id1123712436?i=1000623317022&uo=4",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-04-08",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Daylio - Journal, Diary and Mood Tracker”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260408074013/https://daylio.net/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-04-18",
+   "kind": "product_change",
+   "title": "Version 1.71.0 released",
+   "source": "appstore",
+   "by": "Relaxio s.r.o.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260421162422/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-16",
+   "kind": "product_change",
+   "title": "Version 1.79.3 released",
+   "source": "itunes",
+   "by": "Relaxio s.r.o.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2019-04-14",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20190414000951/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2020-01-06",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20200106141748/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2020-05-20",
+   "metric": "site_pages",
+   "value": 1,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2020-06-16",
+   "metric": "site_pages",
+   "value": 2,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2021-01-22",
+   "metric": "site_pages",
+   "value": 6,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2021-03-06",
+   "metric": "site_pages",
+   "value": 7,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2021-08-04",
+   "metric": "site_pages",
+   "value": 28,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2021-08-12",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20210812111349/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2021-09-26",
+   "metric": "site_pages",
+   "value": 30,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2021-10-17",
+   "metric": "site_pages",
+   "value": 33,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2022-07-03",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20220703024138/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2022-07-03",
+   "metric": "play_rating_count",
+   "value": 351000,
+   "url": "https://web.archive.org/web/20220703024138/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2022-08-12",
+   "metric": "site_pages",
+   "value": 35,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2023-02-01",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20230201060000/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2023-02-01",
+   "metric": "play_rating_count",
+   "value": 366000,
+   "url": "https://web.archive.org/web/20230201060000/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2023-02-03",
+   "metric": "site_pages",
+   "value": 36,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2024-01-02",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20240102115013/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2024-01-02",
+   "metric": "play_rating_count",
+   "value": 389000,
+   "url": "https://web.archive.org/web/20240102115013/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2024-10-05",
+   "metric": "site_pages",
+   "value": 37,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2024-11-02",
+   "metric": "site_pages",
+   "value": 74,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2024-11-18",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20241118010132/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2024-11-18",
+   "metric": "play_rating_count",
+   "value": 410000,
+   "url": "https://web.archive.org/web/20241118010132/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2024-12-03",
+   "metric": "site_pages",
+   "value": 78,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-01-13",
+   "metric": "site_pages",
+   "value": 84,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-02-01",
+   "metric": "site_pages",
+   "value": 91,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-03-27",
+   "metric": "site_pages",
+   "value": 117,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-04-14",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20250414055430/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2025-04-14",
+   "metric": "play_rating_count",
+   "value": 424000,
+   "url": "https://web.archive.org/web/20250414055430/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2025-04-25",
+   "metric": "site_pages",
+   "value": 130,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-07-09",
+   "metric": "site_pages",
+   "value": 132,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-08-03",
+   "metric": "site_pages",
+   "value": 136,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-09-16",
+   "metric": "site_pages",
+   "value": 138,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2025-09-17",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20250917095526/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2025-09-17",
+   "metric": "play_rating_count",
+   "value": 435000,
+   "url": "https://web.archive.org/web/20250917095526/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2026-01-31",
+   "metric": "ios_rating_count",
+   "value": 57880,
+   "url": "https://web.archive.org/web/20260131160412/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-01-31",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260131160412/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-02-01",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20260201014141/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2026-02-01",
+   "metric": "play_rating_count",
+   "value": 448000,
+   "url": "https://web.archive.org/web/20260201014141/https://play.google.com/store/apps/details?id=net.daylio"
+  },
+  {
+   "date": "2026-02-06",
+   "metric": "site_pages",
+   "value": 139,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2026-02-22",
+   "metric": "ios_rating_count",
+   "value": 58229,
+   "url": "https://web.archive.org/web/20260222014835/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-02-22",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260222014835/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-03-01",
+   "metric": "site_pages",
+   "value": 146,
+   "url": "https://web.archive.org/web/*/daylio.net*"
+  },
+  {
+   "date": "2026-03-07",
+   "metric": "ios_rating_count",
+   "value": 58409,
+   "url": "https://web.archive.org/web/20260307070430/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-03-07",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260307070430/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-04-21",
+   "metric": "ios_rating_count",
+   "value": 59109,
+   "url": "https://web.archive.org/web/20260421162422/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-04-21",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260421162422/https://apps.apple.com/us/app/daylio-journal-mood-tracker/id1194023242"
+  },
+  {
+   "date": "2026-12-27",
+   "metric": "ios_rating_count",
+   "value": 63291,
+   "url": "https://itunes.apple.com/lookup?id=1194023242&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "partial",
+   "note": "11 captures, sampled 11, 4 rating points, 1 releases seen (1 feature releases shown), 0 captures with a legible price catalogue, 7 unreachable · 0/5 cached"
+  },
+  {
+   "source": "blog",
+   "status": "partial",
+   "note": "1 posts in sitemap, 0 dated, 1 undated (skipped) · 0/2 cached"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "empty",
+   "note": "no HN submissions mention daylio.net · 0/1 cached"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "partial",
+   "note": "70 captures, sampled 16, 10 install readings, 2 unreachable, 4 unscopeable · 0/16 cached"
+  },
+  {
+   "source": "podcast",
+   "status": "ok",
+   "note": "41 search hits, 7 mention \"daylio\", 34 unrelated · 0/1 cached"
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "note": "registered 2015-08-25 · 0/1 cached"
+  },
+  {
+   "source": "structure",
+   "status": "ok",
+   "note": "1674 archived URLs, 148 pages, 3 structural events, 1/15 live pages now 404 (1 unreachable, not counted) · 1/15 cached"
+  },
+  {
+   "source": "tiktok",
+   "status": "blocked",
+   "note": "no tiktok handle resolved"
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "note": "75 captures, sampled 24, 2 positioning changes · 0/25 cached"
+  }
+ ]
+}

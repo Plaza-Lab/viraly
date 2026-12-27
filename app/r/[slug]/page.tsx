@@ -1,33 +1,33 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { DEMO } from "@/lib/demo";
+import { findReport, loadLibrary } from "@/lib/library";
 import { ReportView } from "@/components/ReportView";
 import { TopBar } from "@/components/TopBar";
 
 /**
- * A report at its own address — the product, not a widget on the landing page.
- *
- * For now the only published report is the recorded HabitKit crawl, prerendered at build time with
- * no database, worker or network. Published reports from the library (ARCHITECTURE.md §5) will add
- * their slugs here.
+ * A report at its own address. Every published report (`published/`, written by `npm run publish`)
+ * is prerendered at build time with no database, worker or network. HabitKit is the recorded demo
+ * crawl until a newer crawl of it is published (`lib/library.ts`).
  */
-const REPORTS = { habitkit: DEMO } as const;
+function reportFor(slug: string) {
+  return findReport(slug);
+}
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return Object.keys(REPORTS).map((slug) => ({ slug }));
+  return loadLibrary().map((e) => ({ slug: e.slug }));
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
-  const r = REPORTS[slug as keyof typeof REPORTS];
+  const r = reportFor(slug);
   return r ? { title: `${r.app.name} — growth report · viraly`, description: r.answer.shape } : {};
 }
 
 export default async function ReportPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const report = REPORTS[slug as keyof typeof REPORTS];
+  const report = reportFor(slug);
   if (!report) notFound();
 
   return (

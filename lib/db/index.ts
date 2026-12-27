@@ -29,8 +29,21 @@ export function db(): postgres.Sql {
   return sql;
 }
 
-/** Idempotent. Called on worker start; safe to call repeatedly. */
+/** Any fixed key: every process applying the schema takes the same lock. */
+const SCHEMA_LOCK = 7_204_118;
+
+/**
+ * Idempotent. Called on worker start; safe to call repeatedly — and from several workers at once.
+ *
+ * Without the lock, workers started together each ran the DDL concurrently, took table locks in
+ * different orders, and Postgres killed all but one with `deadlock detected` — so "run as many
+ * workers as you like" left one alive. The advisory lock makes them take turns; it is released when
+ * the transaction ends.
+ */
 export async function applySchema(): Promise<void> {
   const ddl = await readFile(path.join(process.cwd(), "lib/db/schema.sql"), "utf8");
-  await db().unsafe(ddl);
+  await db().begin(async (tx) => {
+    await tx`SELECT pg_advisory_xact_lock(${SCHEMA_LOCK})`;
+    await tx.unsafe(ddl);
+  });
 }

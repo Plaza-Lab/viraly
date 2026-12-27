@@ -1,0 +1,1157 @@
+{
+ "recorded_at": "2026-12-27",
+ "app": {
+  "ios_id": "1528595748",
+  "name": "Finch: Self-Care Pet",
+  "domain": null,
+  "play_id": "com.finch.finch",
+  "play_id_source": "ios bundle id (guess)",
+  "developer": "Finch Care Public Benefit Corporation",
+  "released": "2021-05-12",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/a0/8d/e3a08d97-fdf3-d73d-0961-917257111e1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+  "handles": {}
+ },
+ "events": [
+  {
+   "date": "2021-05-12",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-04-05",
+   "kind": "product_change",
+   "title": "Play installs passed 1,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20220405002912/https://play.google.com/store/apps/details?id=com.finch.finch",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2023-01-06",
+   "kind": "product_change",
+   "title": "Version 3.37.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-01-14",
+   "kind": "product_change",
+   "title": "Version 3.38.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-01-20",
+   "kind": "product_change",
+   "title": "Version 3.39.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-02-01",
+   "kind": "product_change",
+   "title": "Version 3.40.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-02-08",
+   "kind": "product_change",
+   "title": "Version 3.41.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-02-25",
+   "kind": "product_change",
+   "title": "Version 3.43.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-03-12",
+   "kind": "product_change",
+   "title": "Version 3.45.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-03-31",
+   "kind": "product_change",
+   "title": "Version 3.48.0: Hi Finch Fam, this update includes: More pride items in Everyday Collection (e.g., disability…",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-04-05",
+   "kind": "product_change",
+   "title": "Version 3.49.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-10-17",
+   "kind": "product_change",
+   "title": "Version 3.66.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-12-20",
+   "kind": "product_change",
+   "title": "Version 3.67.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-01-03",
+   "kind": "product_change",
+   "title": "Freemium — 8 plans: $5.99/month, $9.99/month, $29.99/year, $39.99/year, $41.99/year, $49.99/year, $59.99/year, $69.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-01-03",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-02-14",
+   "kind": "product_change",
+   "title": "Version 3.68.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-03-19",
+   "kind": "product_change",
+   "title": "Version 3.69.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-04-16",
+   "kind": "product_change",
+   "title": "Added plan: Guardian $7.99/month",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-04-16",
+   "kind": "product_change",
+   "title": "Retired plan: Finch Plus $49.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-05-07",
+   "kind": "product_change",
+   "title": "Version 3.70.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-05-31",
+   "kind": "product_change",
+   "title": "Play installs passed 5,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20240531203006/https://play.google.com/store/apps/details?id=com.finch.finch",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "product_change",
+   "title": "Added plan: Finch Plus $49.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-06-03",
+   "kind": "product_change",
+   "title": "Retired plan: Finch Plus $39.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-07-11",
+   "kind": "product_change",
+   "title": "Version 3.71.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20240910145605/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-11-01",
+   "kind": "product_change",
+   "title": "Added plan: Finch Plus $44.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-11-01",
+   "kind": "product_change",
+   "title": "Retired plan: Finch Plus $29.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-11-01",
+   "kind": "aso",
+   "title": "App Store title changed to “Finch: Self-Care Pet”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-11-01",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-03",
+   "kind": "product_change",
+   "title": "Version 3.73.0 released",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250610224427/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-08-01",
+   "kind": "product_change",
+   "title": "Play installs passed 10,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20250801164907/https://play.google.com/store/apps/details?id=com.finch.finch",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $39.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $9.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $69.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $5.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Added plan: Finch Plus $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $41.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $44.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Price changed: Finch Plus $59.99 → $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Retired plan: Guardian $7.99/month",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-12",
+   "kind": "product_change",
+   "title": "Retired plan: Finch Plus $49.99/year",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-11-02",
+   "kind": "product_change",
+   "title": "Added plan: Finch Plus $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-11-02",
+   "kind": "product_change",
+   "title": "Added plan: Guardian $7.99/month",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-11-02",
+   "kind": "product_change",
+   "title": "Retired plan: Finch Plus $0.00",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-05-12",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “New free-spirited micropet, boho outfits and more!”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260512175326/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-06-12",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Team up with Supergirl on a cosmic adventure!”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260612012254/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-08-01",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Morning Routines & ADHD Help”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260801091423/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Event Invites & RSVP Tracker”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261001130958/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Daily Journal & Habit Tracker”",
+   "source": "appstore",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261201163440/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "product_change",
+   "title": "Version 3.73.250 released",
+   "source": "itunes",
+   "by": "Finch Care Public Benefit Corporation",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/finch-self-care-pet/id1528595748",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2021-11-01",
+   "metric": "play_installs",
+   "value": "10,000+",
+   "url": "https://web.archive.org/web/20211101173933/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2022-04-05",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20220405002912/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2022-10-17",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20221017123038/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2022-10-17",
+   "metric": "play_rating_count",
+   "value": 102000,
+   "url": "https://web.archive.org/web/20221017123038/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2023-02-28",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20230228070449/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2023-02-28",
+   "metric": "play_rating_count",
+   "value": 125000,
+   "url": "https://web.archive.org/web/20230228070449/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2023-04-06",
+   "metric": "ios_rating_count",
+   "value": 170388,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2023-04-06",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20230406094209/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-01-03",
+   "metric": "ios_rating_count",
+   "value": 229785,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-01-03",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-01-03",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-01-03",
+   "metric": "ios_price_year",
+   "value": 29.99,
+   "url": "https://web.archive.org/web/20240103201521/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-04-16",
+   "metric": "ios_rating_count",
+   "value": 260332,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-04-16",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-04-16",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-04-16",
+   "metric": "ios_price_year",
+   "value": 29.99,
+   "url": "https://web.archive.org/web/20240416195102/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-05-31",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20240531203006/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2024-05-31",
+   "metric": "play_rating_count",
+   "value": 235000,
+   "url": "https://web.archive.org/web/20240531203006/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2024-06-03",
+   "metric": "ios_rating_count",
+   "value": 273447,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-06-03",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-06-03",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-06-03",
+   "metric": "ios_price_year",
+   "value": 29.99,
+   "url": "https://web.archive.org/web/20240603115309/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-07-07",
+   "metric": "ios_rating_count",
+   "value": 284022,
+   "url": "https://web.archive.org/web/20240707095731/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-07-07",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20240707095731/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-07-07",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20240707095731/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-07-07",
+   "metric": "ios_price_year",
+   "value": 29.99,
+   "url": "https://web.archive.org/web/20240707095731/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-09-10",
+   "metric": "ios_rating_count",
+   "value": 307154,
+   "url": "https://web.archive.org/web/20240910145605/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-09-10",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20240910145605/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-09-10",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20240910145605/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-09-10",
+   "metric": "ios_price_year",
+   "value": 29.99,
+   "url": "https://web.archive.org/web/20240910145605/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-10-04",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20241004053338/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2024-10-04",
+   "metric": "play_rating_count",
+   "value": 276000,
+   "url": "https://web.archive.org/web/20241004053338/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2024-11-01",
+   "metric": "ios_rating_count",
+   "value": 330976,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-11-01",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-11-01",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-11-01",
+   "metric": "ios_price_year",
+   "value": 39.99,
+   "url": "https://web.archive.org/web/20241101234758/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2024-12-02",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20241202024626/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2024-12-02",
+   "metric": "play_rating_count",
+   "value": 300000,
+   "url": "https://web.archive.org/web/20241202024626/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-01-13",
+   "metric": "ios_rating_count",
+   "value": 369743,
+   "url": "https://web.archive.org/web/20250113031755/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-01-13",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20250113031755/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-01-13",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20250113031755/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-01-13",
+   "metric": "ios_price_year",
+   "value": 39.99,
+   "url": "https://web.archive.org/web/20250113031755/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-03-09",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20250309132734/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-03-09",
+   "metric": "play_rating_count",
+   "value": 352000,
+   "url": "https://web.archive.org/web/20250309132734/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-03-12",
+   "metric": "ios_rating_count",
+   "value": 408033,
+   "url": "https://web.archive.org/web/20250312093400/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-03-12",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20250312093400/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-03-12",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20250312093400/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-03-12",
+   "metric": "ios_price_year",
+   "value": 39.99,
+   "url": "https://web.archive.org/web/20250312093400/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-05-03",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20250503110425/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-05-03",
+   "metric": "play_rating_count",
+   "value": 391000,
+   "url": "https://web.archive.org/web/20250503110425/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-06-10",
+   "metric": "ios_rating_count",
+   "value": 491239,
+   "url": "https://web.archive.org/web/20250610224427/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-06-10",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20250610224427/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-06-10",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20250610224427/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-06-10",
+   "metric": "ios_price_year",
+   "value": 39.99,
+   "url": "https://web.archive.org/web/20250610224427/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-07-27",
+   "metric": "ios_rating_count",
+   "value": 518620,
+   "url": "https://web.archive.org/web/20250727104839/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-07-27",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20250727104839/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-07-27",
+   "metric": "ios_price_month",
+   "value": 5.99,
+   "url": "https://web.archive.org/web/20250727104839/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-07-27",
+   "metric": "ios_price_year",
+   "value": 39.99,
+   "url": "https://web.archive.org/web/20250727104839/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-08-01",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20250801164907/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-08-01",
+   "metric": "play_rating_count",
+   "value": 439000,
+   "url": "https://web.archive.org/web/20250801164907/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-09-12",
+   "metric": "ios_rating_count",
+   "value": 544156,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-09-12",
+   "metric": "ios_rating_avg",
+   "value": 5,
+   "url": "https://web.archive.org/web/20250912171529/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-11-02",
+   "metric": "ios_rating_count",
+   "value": 560805,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-11-02",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-11-02",
+   "metric": "ios_price_month",
+   "value": 7.99,
+   "url": "https://web.archive.org/web/20251102113413/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2025-12-01",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20251201223008/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2025-12-01",
+   "metric": "play_rating_count",
+   "value": 496000,
+   "url": "https://web.archive.org/web/20251201223008/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-01-01",
+   "metric": "ios_rating_count",
+   "value": 599991,
+   "url": "https://web.archive.org/web/20260101150123/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-01-01",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20260101150123/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-03-01",
+   "metric": "ios_rating_count",
+   "value": 648419,
+   "url": "https://web.archive.org/web/20260301194629/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-03-01",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20260301194629/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-03-05",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20260305185916/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-03-05",
+   "metric": "play_rating_count",
+   "value": 545000,
+   "url": "https://web.archive.org/web/20260305185916/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-05-12",
+   "metric": "ios_rating_count",
+   "value": 694990,
+   "url": "https://web.archive.org/web/20260512175326/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-05-12",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20260512175326/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-06-12",
+   "metric": "ios_rating_count",
+   "value": 711941,
+   "url": "https://web.archive.org/web/20260612012254/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-06-12",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20260612012254/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-07-23",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20260723201426/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-07-23",
+   "metric": "play_rating_count",
+   "value": 602000,
+   "url": "https://web.archive.org/web/20260723201426/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_count",
+   "value": 733888,
+   "url": "https://web.archive.org/web/20260801091423/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20260801091423/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-09-26",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20260926165957/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-09-26",
+   "metric": "play_rating_count",
+   "value": 625000,
+   "url": "https://web.archive.org/web/20260926165957/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-10-01",
+   "metric": "ios_rating_count",
+   "value": 757969,
+   "url": "https://web.archive.org/web/20261001130958/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-10-01",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20261001130958/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-12-01",
+   "metric": "ios_rating_count",
+   "value": 781521,
+   "url": "https://web.archive.org/web/20261201163440/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-12-01",
+   "metric": "ios_rating_avg",
+   "value": 4.9,
+   "url": "https://web.archive.org/web/20261201163440/https://apps.apple.com/us/app/finch-self-care-pet/id1528595748"
+  },
+  {
+   "date": "2026-12-07",
+   "metric": "play_installs",
+   "value": "10,000,000+",
+   "url": "https://web.archive.org/web/20261207063006/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-12-07",
+   "metric": "play_rating_count",
+   "value": 647000,
+   "url": "https://web.archive.org/web/20261207063006/https://play.google.com/store/apps/details?id=com.finch.finch"
+  },
+  {
+   "date": "2026-12-27",
+   "metric": "ios_rating_count",
+   "value": 788996,
+   "url": "https://itunes.apple.com/lookup?id=1528595748&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "ok",
+   "note": "36 captures, sampled 20, 20 rating points, 262 releases seen (16 feature releases shown), 12 captures with a legible price catalogue · 0/21 cached"
+  },
+  {
+   "source": "blog",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "partial",
+   "note": "40 captures, sampled 16, 15 install readings, 1 unscopeable · 0/18 cached"
+  },
+  {
+   "source": "podcast",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "rdap",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "structure",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "tiktok",
+   "status": "blocked",
+   "note": "no tiktok handle resolved"
+  },
+  {
+   "source": "wayback",
+   "status": "blocked",
+   "note": "no domain resolved"
+  }
+ ]
+}

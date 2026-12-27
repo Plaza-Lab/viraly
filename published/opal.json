@@ -1,0 +1,2202 @@
+{
+ "recorded_at": "2026-12-27",
+ "app": {
+  "ios_id": "1497465230",
+  "name": "Opal: Screen Time Control",
+  "domain": "opalapp.com",
+  "play_id": "com.withopal.opal",
+  "play_id_source": "assetlinks.json",
+  "developer": "OPAL OS CORPORATION",
+  "released": "2020-12-15",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/21/bb/2d21bb78-ee3a-c2fc-9328-0a19d3b967f4/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+  "handles": {
+   "x": "opalapp",
+   "tiktok": "opal",
+   "youtube": "opalapp",
+   "instagram": "opalapp"
+  }
+ },
+ "events": [
+  {
+   "date": "2014-03-24",
+   "kind": "mention",
+   "title": "Simple recommendation system written in Ruby",
+   "source": "hackernews",
+   "by": "otobrglez",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=7457818",
+   "number": 157,
+   "date_exact": true
+  },
+  {
+   "date": "2014-06-05",
+   "kind": "product_change",
+   "title": "Domain opalapp.com registered",
+   "source": "rdap",
+   "by": null,
+   "by_founder": true,
+   "url": "https://rdap.org/domain/opalapp.com",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2014-08-29",
+   "kind": "mention",
+   "title": "How to Use Amazon SQS from Sinatra / Ruby",
+   "source": "hackernews",
+   "by": "otobrglez",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=8242594",
+   "number": 2,
+   "date_exact": true
+  },
+  {
+   "date": "2014-10-30",
+   "kind": "mention",
+   "title": "1 month – 4 prototypes and MVPs",
+   "source": "hackernews",
+   "by": "otobrglez",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=8533780",
+   "number": 1,
+   "date_exact": true
+  },
+  {
+   "date": "2014-12-18",
+   "kind": "product_change",
+   "title": "First archived: “manage what's new learn more This user has not enabled any redirections. What…”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20141218042652/http://opalapp.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2015-04-20",
+   "kind": "mention",
+   "title": "Using Grunt for S3 deployment / sync",
+   "source": "hackernews",
+   "by": "otobrglez",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=9407137",
+   "number": 3,
+   "date_exact": true
+  },
+  {
+   "date": "2016-01-11",
+   "kind": "product_change",
+   "title": "Positioning changed to: “opalapp.com is coming soon”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20160111062256/http://opalapp.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2020-10-27",
+   "kind": "own_content",
+   "title": "Started a TikTok account, @opal",
+   "source": "tiktok",
+   "by": "Opal",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261112202434/https://www.tiktok.com/@opal",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2020-12-15",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2021-02-03",
+   "kind": "own_content",
+   "title": "An Unplugged Nighttime Routine | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/an-unplugged-night-time-routine",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2021-03-22",
+   "kind": "own_content",
+   "title": "5 Alternatives to Scrolling on Social Media | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/alternatives-to-scrolling",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-07-04",
+   "kind": "own_content",
+   "title": "How ADHD Affects Adults | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/adhd-in-adults",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-07-04",
+   "kind": "own_content",
+   "title": "How to Manage ADHD Symptoms at Work | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/adhd-symptoms-at-work",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-07-14",
+   "kind": "own_content",
+   "title": "5 Ways to Focus with ADHD | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/5-ways-to-use-opal-to-focus-with-adhd",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-07-22",
+   "kind": "own_content",
+   "title": "15 Tips to Control Phone Addiction | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/15-tips-to-control-phone-addiction",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-10-15",
+   "kind": "own_content",
+   "title": "9 Tips On How to Study Better | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/9-tips-on-how-to-study-better",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-10-15",
+   "kind": "own_content",
+   "title": "21 Website Blockers For Studying, Productivity, &amp; Focus | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/9-website-blockers-for-studying-productivity-focus",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2022-10-19",
+   "kind": "own_content",
+   "title": "5 ways to focus better with Opal | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/5-ways-to-focus-better-with-opal",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-06-15",
+   "kind": "own_content",
+   "title": "7 Effective Ways to Block Tinder On iPhone | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/7-effective-ways-to-block-tinder-on-iphone",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "own_content",
+   "title": "4 Practical Ways to Block Reddit On Iphone A Comprehensive Guide | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/4-ways-to-block-reddit-on-iphone",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-06-16",
+   "kind": "own_content",
+   "title": "5 Sure-fire Ways to Block Discord on iPhone | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/5-ways-to-block-discord-on-iphone",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-07-06",
+   "kind": "own_content",
+   "title": "Unplugging for Bliss: Discover the Transformative Benefits of Digital Detox | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/benefits-of-digital-detox",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "own_content",
+   "title": "20 Practical Tips For Keeping Focus While Working From Home | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/20-practical-tips-for-keeping-focus-while-working-from-home",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "own_content",
+   "title": "Best Dumb Phones Available On The Market for 2024 | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/best-dumb-phones",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-07-12",
+   "kind": "own_content",
+   "title": "Best Noise Cancelling Headphones In 2023 [UPDATED] | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/best-noise-cancelling-headphones-in-2023",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-08-07",
+   "kind": "own_content",
+   "title": "Parenting in the Digital Age: Harness the Power of App Blocking | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/app-blocking-for-parenting",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-08-18",
+   "kind": "own_content",
+   "title": "App Blocking: Your Secret Weapon for Digital Wellness | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/app-blocking-for-digital-wellness",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-08-20",
+   "kind": "own_content",
+   "title": "Refresh Your Mind and Body: The Benefits of a Digital Detox Challenge | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/benefits-of-a-digital-detox-challenge",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-09-29",
+   "kind": "own_content",
+   "title": "App Blocking and Productivity: Saying Goodbye to Distracting Apps in the Workplace | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/app-blocking-and-productivity",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2023-11-06",
+   "kind": "mention",
+   "title": "Show HN: OpalOPC – OPC UA Vulnerability Scanner",
+   "source": "hackernews",
+   "by": "ValtteriL",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=38166267",
+   "number": 2,
+   "date_exact": true
+  },
+  {
+   "date": "2024-02-12",
+   "kind": "mention",
+   "title": "Show HN: OpalOPC Checks OPC UA for Security Issues",
+   "source": "hackernews",
+   "by": "ValtteriL",
+   "by_founder": false,
+   "url": "https://news.ycombinator.com/item?id=39347833",
+   "number": 1,
+   "date_exact": true
+  },
+  {
+   "date": "2024-07-15",
+   "kind": "product_change",
+   "title": "Version 3.69: We've made many UX improvements across the app.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-07-22",
+   "kind": "product_change",
+   "title": "Version 3.70.1: In this release we've improved how App Lists work (previously called App Groups) in response to…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-07-22",
+   "kind": "product_change",
+   "title": "Version 3.70: In this release we've improved how App Lists work (previously called App Groups) in response to…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-07-29",
+   "kind": "product_change",
+   "title": "Version 3.71: In this version of the app, we've added button haptics throughout the app.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-08-05",
+   "kind": "product_change",
+   "title": "Version 3.72: In this update we've made some visual improvements including a clearer progress bar on your…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-08-12",
+   "kind": "product_change",
+   "title": "Version 3.73: In this update, we've made it easier to connect with friends on Opal!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-08-19",
+   "kind": "product_change",
+   "title": "Version 3.74: In this release, we're starting to roll out some improvements to our referral program including…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-08-26",
+   "kind": "product_change",
+   "title": "Version 3.75: As part of our ongoing efforts to support iOS 18, this update ensures Opal runs smoothly on the…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-09-02",
+   "kind": "product_change",
+   "title": "Version 3.76: We've made several improvements and fixes in this update to ensure Opal continues to run…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-09-09",
+   "kind": "product_change",
+   "title": "Version 3.77: In this update, we've started to rollout our new Coach feature to a small number of people.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-09-24",
+   "kind": "product_change",
+   "title": "Version 3.79: In this update, we’ve made several improvements to enhance your Opal experience.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-07",
+   "kind": "product_change",
+   "title": "Version 3.81.1: In this update, we’ve added support for Spanish and Portuguese to make Opal even more…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-07",
+   "kind": "product_change",
+   "title": "Version 3.81: In this update, we’ve added support for Spanish and Portuguese to make Opal even more…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-14",
+   "kind": "product_change",
+   "title": "Version 3.82: In this release, we've introduced a new prompt to help you stay on track during your sessions.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-21",
+   "kind": "product_change",
+   "title": "Version 3.83: In this update, we've improved app performance and resolved a few bugs for a smoother…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-22",
+   "kind": "product_change",
+   "title": "Version 3.83.1: In this update, we've improved app performance and resolved a few bugs for a smoother…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-31",
+   "kind": "product_change",
+   "title": "Version 3.84: We're excited to introduce a new feature to help you stay on track with your goals.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-11-12",
+   "kind": "product_change",
+   "title": "Freemium — 7 plans: $4.99, $9.99, $8.99/month, $19.99/month, $59.99/year, $69.99/year, $99.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-11-18",
+   "kind": "product_change",
+   "title": "Version 3.87: Get ready for a smoother Opal experience!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-11-20",
+   "kind": "product_change",
+   "title": "Version 3.87.1: Get ready for a smoother Opal experience!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-12-02",
+   "kind": "product_change",
+   "title": "Version 3.89: In this version, we’re excited to bring a fresh approach to the customized block screens that…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-12-07",
+   "kind": "product_change",
+   "title": "Languages changed to: English, French, Portuguese, Spanish",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2024-12-09",
+   "kind": "product_change",
+   "title": "Version 3.90: In this update, we’re introducing Focus History, now available in the Blocks tab!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-12-12",
+   "kind": "product_change",
+   "title": "Version 3.90.1: In this update, we’re introducing Focus History, now available in the Blocks tab!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-12-19",
+   "kind": "product_change",
+   "title": "Version 3.91.3: In this update, we’ve implemented targeted enhancements to optimize performance and improve…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-03",
+   "kind": "product_change",
+   "title": "Version 3.91.4: In this update, we’ve implemented targeted enhancements to optimize performance and improve…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-06",
+   "kind": "product_change",
+   "title": "Version 3.92: In this version, we’re excited to introduce a new Milestone drawer in the Profile tab for some…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-13",
+   "kind": "product_change",
+   "title": "Version 3.93: In this version of Opal, we've made improvements to keep your app experience smooth and…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-15",
+   "kind": "product_change",
+   "title": "Added plan: Opal Premium $129.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-01-15",
+   "kind": "product_change",
+   "title": "Retired plan: Opal Premium $69.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-01-15",
+   "kind": "product_change",
+   "title": "Version 3.93.1: In this version of Opal, we've made improvements to keep your app experience smooth and…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-20",
+   "kind": "product_change",
+   "title": "Version 3.94: This update introduces Streaks for some of our Gems!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-23",
+   "kind": "product_change",
+   "title": "Version 3.94.1: This update introduces Streaks for some of our Gems!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-26",
+   "kind": "product_change",
+   "title": "Version 3.95: This update brings a fresh dose of improvements to help you stay focused and in control of your…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-01-27",
+   "kind": "product_change",
+   "title": "Version 3.95.1: This update brings a fresh dose of improvements to help you stay focused and in control of your…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-03",
+   "kind": "product_change",
+   "title": "Version 3.96: This update brings behind-the-scenes improvements to make your experience even smoother.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-04",
+   "kind": "product_change",
+   "title": "Version 3.96.1: This update brings behind-the-scenes improvements to make your experience even smoother.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-17",
+   "kind": "product_change",
+   "title": "Version 3.98: In this update, we’re introducing a brand-new Milestone detail screen, giving you deeper…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "product_change",
+   "title": "Added plan: Opal Premium $69.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-02-20",
+   "kind": "product_change",
+   "title": "Retired plan: Opal Premium $129.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-02-24",
+   "kind": "product_change",
+   "title": "Version 3.99: This update brings even more motivation to your Focus journey with new milestones to unlock!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-27",
+   "kind": "product_change",
+   "title": "Version 3.99.1: This update brings even more motivation to your Focus journey with new milestones to unlock!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-03-17",
+   "kind": "product_change",
+   "title": "Version 3.102: Stay on Track with Streaks & Leaderboards!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-03-18",
+   "kind": "product_change",
+   "title": "Version 3.102.1: Stay on Track with Streaks & Leaderboards!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-04-02",
+   "kind": "product_change",
+   "title": "Added plan: Opal Premium $1.39",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-02",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $59.99 → $99.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-02",
+   "kind": "product_change",
+   "title": "Retired plan: Opal Premium $69.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-02",
+   "kind": "product_change",
+   "title": "Languages changed to: English, French, German, Portuguese, Spanish",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-22",
+   "kind": "product_change",
+   "title": "Version 3.107: This update brings a fun new way to stay connected and motivated with friends — you can now…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-04-23",
+   "kind": "product_change",
+   "title": "Version 3.107.1: This update brings a fun new way to stay connected and motivated with friends — you can now…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-04-28",
+   "kind": "product_change",
+   "title": "Version 3.108: We're starting to roll out Friends Profiles!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-05",
+   "kind": "product_change",
+   "title": "Version 3.109: We’ve made some thoughtful updates to help you stay more focused, more easily.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-12",
+   "kind": "product_change",
+   "title": "Version 3.110: This week’s update brings a few thoughtful improvements to help you stay focused and feel more…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-14",
+   "kind": "product_change",
+   "title": "Version 3.110.1: This week’s update brings a few thoughtful improvements to help you stay focused and feel more…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-19",
+   "kind": "product_change",
+   "title": "Version 3.111: We’ve made a few important under-the-hood improvements to keep things running smoothly and…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-26",
+   "kind": "product_change",
+   "title": "Version 3.112: Staying motivated just got more fun!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-05-28",
+   "kind": "product_change",
+   "title": "Version 3.112.1: Staying motivated just got more fun!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-02",
+   "kind": "product_change",
+   "title": "Version 3.113: Milestone mania!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "product_change",
+   "title": "Added plan: Opal Premium $19.99/month",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "product_change",
+   "title": "Retired plan: Opal Premium $99.99/year",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-06-06",
+   "kind": "own_content",
+   "title": "Opal Named Apple Design Award Finalist – A Big Win for Focus! | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/apple-design-award-finalist",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "product_change",
+   "title": "Version 3.115: This update brings a few subtle but helpful improvements to your experience with Opal.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-23",
+   "kind": "product_change",
+   "title": "Version 3.116: In this release we've re-added a way to name your Locks and Limits.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-30",
+   "kind": "product_change",
+   "title": "Version 3.117: We’ve given Opal a fresh new look and some exciting upgrades!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-07-07",
+   "kind": "product_change",
+   "title": "Version 3.118: This update makes staying focused smoother than ever!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-08-11",
+   "kind": "product_change",
+   "title": "Version 3.123: This week’s update makes staying focused even easier.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-08-18",
+   "kind": "product_change",
+   "title": "Version 3.124: In this version, some of you will start noticing better daily insights into how you use your…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-08-25",
+   "kind": "product_change",
+   "title": "Version 3.125: This update brings a smoother and more delightful experience to Mini Games with some fun…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $99.99 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $4.99 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $19.99 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $8.99 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $1.39 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $9.99 → $0.00",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Price changed: Opal Premium $99.99 → $0.00/month",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-08-26",
+   "kind": "product_change",
+   "title": "Version 3.125.1: This update brings a smoother and more delightful experience to Mini Games with some fun…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-09-03",
+   "kind": "product_change",
+   "title": "Play installs passed 10,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20250903113610/https://play.google.com/store/apps/details?id=com.withopal.opal",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-09-15",
+   "kind": "product_change",
+   "title": "Version 3.128: Just a little tune-up this week!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-09-23",
+   "kind": "product_change",
+   "title": "Version 3.129.1: We’ve made sure Opal feels right at home on iOS 26!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-09-23",
+   "kind": "product_change",
+   "title": "Version 3.129: We’ve made sure Opal feels right at home on iOS 26!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-10-05",
+   "kind": "product_change",
+   "title": "Languages changed to: English, French, German, Italian, Portuguese, Spanish",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-10-21",
+   "kind": "product_change",
+   "title": "Play installs passed 50,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20251021092354/https://play.google.com/store/apps/details?id=com.withopal.opal",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-11-13",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20251113175956/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-01-16",
+   "kind": "own_content",
+   "title": "We Don&#x27;t Need to Fear AI Taking Our Jobs. We Need to Fear It Taking Our Attention. |…",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/ai-attention-fear",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-02-02",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260202022507/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-03-19",
+   "kind": "own_content",
+   "title": "Bell-to-Bed, Not Bell-to-Bell: Why School Phone Bans Stop at 3:15pm | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/bell-to-bed-not-bell-to-bell",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-03-31",
+   "kind": "product_change",
+   "title": "Play installs passed 100,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20260331091749/https://play.google.com/store/apps/details?id=com.withopal.opal",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-03-31",
+   "kind": "product_change",
+   "title": "Version 3.155: In this update, we’ve addressed several minor issues and made overall improvements.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260405210242/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-04-05",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “An emotional wellbeing journal”",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260405210242/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-04-06",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Opal - The #1 Screen Time App”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260406231359/https://opalapp.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-04-24",
+   "kind": "product_change",
+   "title": "Version 3.158: In this update, we’ve addressed several minor issues and made overall improvements.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260510033427/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-05-31",
+   "kind": "product_change",
+   "title": "Version 4.0.3: Opal has always worked when you set the rules.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260601201542/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-07-03",
+   "kind": "product_change",
+   "title": "Version 4.3.1: Last time we shared a list of what we'd fix next, in priority order.",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260704233302/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-07-04",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Start a 2-day Detox timer this 4th of July.”",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260704233302/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-07-13",
+   "kind": "product_change",
+   "title": "Play installs passed 500,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20260713122506/https://play.google.com/store/apps/details?id=com.withopal.opal",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-08-20",
+   "kind": "own_content",
+   "title": "What is attention health? | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/attention-health-new-category",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-08-31",
+   "kind": "product_change",
+   "title": "Version 4.13: Fixed a crash that could freeze new users on the final step of setup",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260906025939/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-09-06",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “An emotional wellbeing journal”",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260906025939/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-10-12",
+   "kind": "product_change",
+   "title": "Version 4.19: Take a break, keep your streak Vacation Mode pauses the Rules you pick for as long as you need…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261013154828/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "aso",
+   "title": "App Store subtitle changed to “Focus, App Blocker & Timer”",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261013154828/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-10-13",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261013154828/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-11-02",
+   "kind": "own_content",
+   "title": "AI agents and the dumb phone: two futures for our attention | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/ai-agents-dumb-phone-attention",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-11-09",
+   "kind": "product_change",
+   "title": "Version 4.23: What's new in Opal: See how close you are to your next referral reward right from the Home…",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261112202447/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-11-10",
+   "kind": "own_content",
+   "title": "AI literacy is going to be a defining skill in the next decade | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/ai-literacy-2026",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-11-12",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Opal: Screen Time App and App Blocker”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261112202427/https://opalapp.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "own_content",
+   "title": "Attention Health Review: November 2026 | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/attention-health-review-november-2026",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "own_content",
+   "title": "The next generation of hardware is trying to get us off of our screens | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/ai-hardware-off-screens-2026",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-06",
+   "kind": "product_change",
+   "title": "Play installs passed 1,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20261206104534/https://play.google.com/store/apps/details?id=com.withopal.opal",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "product_change",
+   "title": "Version 4.27: Your Rules just got a fresh look!",
+   "source": "appstore",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261209072136/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-17",
+   "kind": "own_content",
+   "title": "Agency is the word of the year, and the skill that matters most | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/agency-word-of-the-year-2026",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "product_change",
+   "title": "Version 4.29 released",
+   "source": "itunes",
+   "by": "OPAL OS CORPORATION",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/opal-screen-time-control/id1497465230",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-22",
+   "kind": "own_content",
+   "title": "Getting SMBs the tools to win, and not just people working in tech | Opal",
+   "source": "blog",
+   "by": "Opal: Screen Time Control",
+   "by_founder": true,
+   "url": "https://opalapp.com/blog/beside-tools-for-local-businesses",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2024-11-12",
+   "metric": "ios_rating_count",
+   "value": 32124,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-11-12",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-11-12",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-11-12",
+   "metric": "ios_price_year",
+   "value": 59.99,
+   "url": "https://web.archive.org/web/20241112153056/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-12-07",
+   "metric": "ios_rating_count",
+   "value": 33350,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-12-07",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-12-07",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2024-12-07",
+   "metric": "ios_price_year",
+   "value": 59.99,
+   "url": "https://web.archive.org/web/20241207202304/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-01-15",
+   "metric": "ios_rating_count",
+   "value": 36053,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-01-15",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-01-15",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-01-15",
+   "metric": "ios_price_year",
+   "value": 59.99,
+   "url": "https://web.archive.org/web/20250115072100/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-02-20",
+   "metric": "ios_rating_count",
+   "value": 38620,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-02-20",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-02-20",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-02-20",
+   "metric": "ios_price_year",
+   "value": 59.99,
+   "url": "https://web.archive.org/web/20250220004421/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-04-02",
+   "metric": "ios_rating_count",
+   "value": 41029,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-04-02",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-04-02",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-04-02",
+   "metric": "ios_price_year",
+   "value": 99.99,
+   "url": "https://web.archive.org/web/20250402142012/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-06-06",
+   "metric": "ios_rating_count",
+   "value": 43944,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-06-06",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-06-06",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-06-06",
+   "metric": "ios_price_year",
+   "value": 99.99,
+   "url": "https://web.archive.org/web/20250606005621/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-07-14",
+   "metric": "ios_rating_count",
+   "value": 46280,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-07-14",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-07-14",
+   "metric": "ios_price_month",
+   "value": 8.99,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-07-14",
+   "metric": "ios_price_year",
+   "value": 99.99,
+   "url": "https://web.archive.org/web/20250714051244/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-07-22",
+   "metric": "play_installs",
+   "value": "1,000+",
+   "url": "https://web.archive.org/web/20250722184708/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2025-08-26",
+   "metric": "ios_rating_count",
+   "value": 48515,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-08-26",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-08-26",
+   "metric": "ios_price_month",
+   "value": 0,
+   "url": "https://web.archive.org/web/20250826224039/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-09-03",
+   "metric": "play_installs",
+   "value": "10,000+",
+   "url": "https://web.archive.org/web/20250903113610/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2025-10-05",
+   "metric": "ios_rating_count",
+   "value": 53402,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-10-05",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-10-05",
+   "metric": "ios_price_month",
+   "value": 0,
+   "url": "https://web.archive.org/web/20251005165840/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-10-21",
+   "metric": "play_installs",
+   "value": "50,000+",
+   "url": "https://web.archive.org/web/20251021092354/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2025-10-21",
+   "metric": "play_rating_count",
+   "value": 292,
+   "url": "https://web.archive.org/web/20251021092354/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2025-11-05",
+   "metric": "tiktok_followers",
+   "value": 8360,
+   "url": "https://web.archive.org/web/20251105134928/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2025-11-05",
+   "metric": "tiktok_videos",
+   "value": 332,
+   "url": "https://web.archive.org/web/20251105134928/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2025-11-05",
+   "metric": "tiktok_likes",
+   "value": 482900,
+   "url": "https://web.archive.org/web/20251105134928/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2025-11-13",
+   "metric": "ios_rating_count",
+   "value": 60079,
+   "url": "https://web.archive.org/web/20251113175956/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-11-13",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20251113175956/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2025-12-08",
+   "metric": "tiktok_followers",
+   "value": 8604,
+   "url": "https://web.archive.org/web/20251208184125/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2025-12-08",
+   "metric": "tiktok_videos",
+   "value": 336,
+   "url": "https://web.archive.org/web/20251208184125/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2025-12-08",
+   "metric": "tiktok_likes",
+   "value": 493200,
+   "url": "https://web.archive.org/web/20251208184125/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-01-19",
+   "metric": "tiktok_followers",
+   "value": 9663,
+   "url": "https://web.archive.org/web/20260119045828/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-01-19",
+   "metric": "tiktok_videos",
+   "value": 337,
+   "url": "https://web.archive.org/web/20260119045828/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-01-19",
+   "metric": "tiktok_likes",
+   "value": 555900,
+   "url": "https://web.archive.org/web/20260119045828/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-02-02",
+   "metric": "ios_rating_count",
+   "value": 65946,
+   "url": "https://web.archive.org/web/20260202022507/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-02-02",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260202022507/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-02-04",
+   "metric": "tiktok_followers",
+   "value": 9943,
+   "url": "https://web.archive.org/web/20260204203505/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-02-04",
+   "metric": "tiktok_videos",
+   "value": 338,
+   "url": "https://web.archive.org/web/20260204203505/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-02-04",
+   "metric": "tiktok_likes",
+   "value": 576100,
+   "url": "https://web.archive.org/web/20260204203505/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-03-04",
+   "metric": "ios_rating_count",
+   "value": 67914,
+   "url": "https://web.archive.org/web/20260304041557/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-03-04",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260304041557/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-03-20",
+   "metric": "tiktok_followers",
+   "value": 10100,
+   "url": "https://web.archive.org/web/20260320181923/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-03-20",
+   "metric": "tiktok_videos",
+   "value": 338,
+   "url": "https://web.archive.org/web/20260320181923/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-03-20",
+   "metric": "tiktok_likes",
+   "value": 585000,
+   "url": "https://web.archive.org/web/20260320181923/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-03-31",
+   "metric": "play_installs",
+   "value": "100,000+",
+   "url": "https://web.archive.org/web/20260331091749/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-03-31",
+   "metric": "play_rating_count",
+   "value": 2370,
+   "url": "https://web.archive.org/web/20260331091749/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-04-05",
+   "metric": "ios_rating_count",
+   "value": 69596,
+   "url": "https://web.archive.org/web/20260405210242/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-04-05",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260405210242/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-05-10",
+   "metric": "ios_rating_count",
+   "value": 72011,
+   "url": "https://web.archive.org/web/20260510033427/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-05-10",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260510033427/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-05-16",
+   "metric": "play_installs",
+   "value": "100,000+",
+   "url": "https://web.archive.org/web/20260516030835/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-05-16",
+   "metric": "play_rating_count",
+   "value": 2750,
+   "url": "https://web.archive.org/web/20260516030835/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-06-01",
+   "metric": "ios_rating_count",
+   "value": 73742,
+   "url": "https://web.archive.org/web/20260601201542/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-06-01",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20260601201542/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-07-04",
+   "metric": "ios_rating_count",
+   "value": 82449,
+   "url": "https://web.archive.org/web/20260704233302/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-07-04",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260704233302/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-07-13",
+   "metric": "play_installs",
+   "value": "500,000+",
+   "url": "https://web.archive.org/web/20260713122506/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-07-13",
+   "metric": "play_rating_count",
+   "value": 5460,
+   "url": "https://web.archive.org/web/20260713122506/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-09-06",
+   "metric": "ios_rating_count",
+   "value": 87266,
+   "url": "https://web.archive.org/web/20260906025939/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-09-06",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260906025939/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-10-11",
+   "metric": "play_installs",
+   "value": "500,000+",
+   "url": "https://web.archive.org/web/20261011175951/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-10-11",
+   "metric": "play_rating_count",
+   "value": 9980,
+   "url": "https://web.archive.org/web/20261011175951/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-10-13",
+   "metric": "ios_rating_count",
+   "value": 89689,
+   "url": "https://web.archive.org/web/20261013154828/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-10-13",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20261013154828/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "play_installs",
+   "value": "500,000+",
+   "url": "https://web.archive.org/web/20261112202434/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "play_rating_count",
+   "value": 12000,
+   "url": "https://web.archive.org/web/20261112202434/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "ios_rating_count",
+   "value": 91395,
+   "url": "https://web.archive.org/web/20261112202447/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20261112202447/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "tiktok_followers",
+   "value": 11000,
+   "url": "https://web.archive.org/web/20261112202434/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "tiktok_videos",
+   "value": 341,
+   "url": "https://web.archive.org/web/20261112202434/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-11-12",
+   "metric": "tiktok_likes",
+   "value": 612200,
+   "url": "https://web.archive.org/web/20261112202434/https://www.tiktok.com/@opal"
+  },
+  {
+   "date": "2026-12-06",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20261206104534/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-12-06",
+   "metric": "play_rating_count",
+   "value": 13100,
+   "url": "https://web.archive.org/web/20261206104534/https://play.google.com/store/apps/details?id=com.withopal.opal"
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "ios_rating_count",
+   "value": 92791,
+   "url": "https://web.archive.org/web/20261209072136/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-12-09",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20261209072136/https://apps.apple.com/us/app/opal-screen-time-control/id1497465230"
+  },
+  {
+   "date": "2026-12-27",
+   "metric": "ios_rating_count",
+   "value": 93639,
+   "url": "https://itunes.apple.com/lookup?id=1497465230&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "ok",
+   "note": "23 captures, sampled 20, 20 rating points, 108 releases seen (67 feature releases shown), 9 captures with a legible price catalogue · 0/21 cached"
+  },
+  {
+   "source": "blog",
+   "status": "ok",
+   "note": "30 posts in sitemap, 30 dated · 0/31 cached"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "ok",
+   "note": "6 hits for opalapp.com · 0/1 cached"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "ok",
+   "note": "9 captures, sampled 9, 9 install readings · 0/11 cached"
+  },
+  {
+   "source": "podcast",
+   "status": "empty",
+   "note": "1 search hits, 0 mention \"opalapp\", 1 unrelated · 0/1 cached"
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "note": "registered 2014-06-05 · 0/1 cached"
+  },
+  {
+   "source": "structure",
+   "status": "failed",
+   "note": "web.archive.org 503 Service Unavailable — http://web.archive.org/cdx/search/cdx?url=opalapp.com*&output=json&filter=statuscode:200&collapse=urlkey&fl=timestamp,original&limit=2000"
+  },
+  {
+   "source": "tiktok",
+   "status": "partial",
+   "note": "10 captures, sampled 10: 6 readable for this account; 4 login walls or empty pages · 0/11 cached"
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "note": "19 captures, sampled 19, 4 positioning changes, 2 archive notices skipped · 0/20 cached"
+  }
+ ]
+}

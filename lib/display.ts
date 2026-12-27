@@ -53,7 +53,26 @@ function blogTitle(e: Event): string | null {
   return `Blog post: “${clip(e.title.replace(/\s+[·|–-]\s+[^·|–-]+$/, ""), 80)}”`;
 }
 
+/**
+ * HTML entities that sources pass through from page titles: "We Don&#x27;t Need…" from Opal's blog.
+ * Decoded for the page only; the stored title keeps what the source fetched.
+ */
+const NAMED: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
+export function decodeEntities(s: string): string {
+  return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, code: string) => {
+    if (code[0] === "#") {
+      const n = code[1].toLowerCase() === "x" ? parseInt(code.slice(2), 16) : parseInt(code.slice(1), 10);
+      return Number.isFinite(n) && n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m;
+    }
+    return NAMED[code.toLowerCase()] ?? m;
+  });
+}
+
 export function displayTitle(e: Event): string {
+  return decodeEntities(readerTitle({ ...e, title: decodeEntities(e.title) }));
+}
+
+function readerTitle(e: Event): string {
   const blog = blogTitle(e);
   if (blog) return blog;
   if (e.source === "podcast") return `Podcast: ${clip(e.title, 90)}`;

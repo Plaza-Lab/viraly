@@ -1,0 +1,245 @@
+{
+ "recorded_at": "2026-12-27",
+ "app": {
+  "ios_id": "6740445587",
+  "name": "Halo AI: Photo & Video Editor",
+  "domain": null,
+  "play_id": "com.productstudio.wisp",
+  "play_id_source": "ios bundle id (guess)",
+  "developer": "Product Studio Inc.",
+  "released": "2025-10-03",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/5c/08/505c084f-4cff-b5b9-1421-4b8906d4fd46/app-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+  "handles": {}
+ },
+ "events": [
+  {
+   "date": "2025-10-03",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-03-06",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260306145543/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-08-07",
+   "kind": "product_change",
+   "title": "Version 2.4.0 released",
+   "source": "appstore",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260807222120/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-10-01",
+   "kind": "product_change",
+   "title": "Version 2.10.0: Halo is ready for iOS 27: the top bar now blurs smoothly into your feed as you scroll, with no…",
+   "source": "appstore",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261122114720/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-14",
+   "kind": "product_change",
+   "title": "Version 3.3.0: Improvements to subscription and billing reliability, smoother account sign-in, faster…",
+   "source": "appstore",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261218130916/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2026-12-18",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20261218130916/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-19",
+   "kind": "product_change",
+   "title": "Version 3.4.0 released",
+   "source": "itunes",
+   "by": "Product Studio Inc.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2026-02-28",
+   "metric": "ios_rating_count",
+   "value": 719,
+   "url": "https://web.archive.org/web/20260228023259/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-02-28",
+   "metric": "ios_rating_avg",
+   "value": 4.4,
+   "url": "https://web.archive.org/web/20260228023259/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-03-06",
+   "metric": "ios_rating_count",
+   "value": 780,
+   "url": "https://web.archive.org/web/20260306145543/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-03-06",
+   "metric": "ios_rating_avg",
+   "value": 4.4,
+   "url": "https://web.archive.org/web/20260306145543/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-05-12",
+   "metric": "ios_rating_count",
+   "value": 1296,
+   "url": "https://web.archive.org/web/20260512105458/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-05-12",
+   "metric": "ios_rating_avg",
+   "value": 4.4,
+   "url": "https://web.archive.org/web/20260512105458/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-07-24",
+   "metric": "ios_rating_count",
+   "value": 1923,
+   "url": "https://web.archive.org/web/20260724222604/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-07-24",
+   "metric": "ios_rating_avg",
+   "value": 4.3,
+   "url": "https://web.archive.org/web/20260724222604/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-08-07",
+   "metric": "ios_rating_count",
+   "value": 1971,
+   "url": "https://web.archive.org/web/20260807222120/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-08-07",
+   "metric": "ios_rating_avg",
+   "value": 4.3,
+   "url": "https://web.archive.org/web/20260807222120/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-11-22",
+   "metric": "ios_rating_count",
+   "value": 2122,
+   "url": "https://web.archive.org/web/20261122114720/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-11-22",
+   "metric": "ios_rating_avg",
+   "value": 4.3,
+   "url": "https://web.archive.org/web/20261122114720/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-12-18",
+   "metric": "ios_rating_count",
+   "value": 2127,
+   "url": "https://web.archive.org/web/20261218130916/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-12-18",
+   "metric": "ios_rating_avg",
+   "value": 4.3,
+   "url": "https://web.archive.org/web/20261218130916/https://apps.apple.com/us/app/halo-ai-photo-video-editor/id6740445587"
+  },
+  {
+   "date": "2026-12-27",
+   "metric": "ios_rating_count",
+   "value": 2139,
+   "url": "https://itunes.apple.com/lookup?id=6740445587&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "ok",
+   "note": "7 captures, sampled 7, 7 rating points, 5 releases seen (3 feature releases shown), 0 captures with a legible price catalogue · 0/8 cached"
+  },
+  {
+   "source": "blog",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "empty",
+   "note": "no archived Play captures for com.productstudio.wisp · 0/2 cached"
+  },
+  {
+   "source": "podcast",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "rdap",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "structure",
+   "status": "blocked",
+   "note": "no domain resolved"
+  },
+  {
+   "source": "tiktok",
+   "status": "blocked",
+   "note": "no tiktok handle resolved"
+  },
+  {
+   "source": "wayback",
+   "status": "blocked",
+   "note": "no domain resolved"
+  }
+ ]
+}
