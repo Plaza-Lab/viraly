@@ -1,6 +1,6 @@
 import { test, describe } from "node:test";
 import assert from "node:assert/strict";
-import { hackernews, hnSearchUrl } from "../lib/sources/hackernews.ts";
+import { aboutDomain, hackernews, hnSearchUrl } from "../lib/sources/hackernews.ts";
 import { missingNeeds } from "../lib/sources/registry.ts";
 import type { AppIdentity } from "../lib/schema.ts";
 import { FROZEN_NOW, offlineCtx } from "./helpers.ts";
@@ -63,5 +63,20 @@ describe("hackernews", () => {
     const { coverage } = await hackernews.collect(habitkit, ctx);
     assert.equal(coverage.status, "failed");
     assert.match(coverage.note!, /no fixture for/);
+  });
+});
+
+describe("aboutDomain", () => {
+  // Algolia matched `statusai.com` as words: 24 hits, all status pages, none about the app.
+  test("drops hits that merely share a word with the domain", () => {
+    assert.equal(aboutDomain({ objectID: "1", title: "Vercel Outage", url: "https://www.vercel-status.com/incidents/x" }, "statusai.com"), false);
+    assert.equal(aboutDomain({ objectID: "2", title: "Slack Status", url: "https://status.slack.com/" }, "statusai.com"), false);
+    assert.equal(aboutDomain({ objectID: "3", title: "API Status" }, "statusai.com"), false);
+  });
+  test("keeps links to the domain or a subdomain, and titles naming it", () => {
+    assert.equal(aboutDomain({ objectID: "4", title: "Show HN", url: "https://www.statusai.com/x" }, "statusai.com"), true);
+    assert.equal(aboutDomain({ objectID: "5", title: "Blog", url: "https://blog.statusai.com/p" }, "statusai.com"), true);
+    assert.equal(aboutDomain({ objectID: "6", title: "Ask HN: anyone tried statusai.com?" }, "statusai.com"), true);
+    assert.equal(aboutDomain({ objectID: "7", title: "Not it", url: "https://notstatusai.com/" }, "statusai.com"), false);
   });
 });

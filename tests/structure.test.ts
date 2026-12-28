@@ -101,6 +101,18 @@ describe("retirementCandidates", () => {
     ]);
     assert.deepEqual(out.map((c) => c.path), ["/sebsn"]);
   });
+
+  test("skips framework and API routes — they are plumbing, not pages the team took down", () => {
+    // statusai.com: the report said the team "took down" /_api/v1/access-tokens and /_next/image.
+    const out = retirementCandidates([
+      { path: "/_next/image", date: "2025-04-02" },
+      { path: "/_api/v1/access-tokens", date: "2025-03-25" },
+      { path: "/api/health", date: "2025-03-25" },
+      { path: "/cdn-cgi/l/email-protection", date: "2025-03-25" },
+      { path: "/press", date: "2026-06-04" },
+    ]);
+    assert.deepEqual(out.map((c) => c.path), ["/press"]);
+  });
 });
 
 describe("what they tried and dropped (A3)", () => {

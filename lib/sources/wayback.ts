@@ -180,7 +180,9 @@ const normalise = (s: string) =>
 const NAV_WORDS = new Set([
   "sign", "in", "up", "log", "login", "logout", "menu", "skip", "to", "content",
   "home", "blog", "pricing", "docs", "download", "get", "started", "toggle", "navigation",
-  "features", "reviews", "faq", "app",
+  "features", "reviews", "faq", "faqs", "app", "about", "contact", "support", "help", "press",
+  "careers", "jobs", "team", "community", "discord", "twitter", "x", "instagram", "tiktok",
+  "youtube", "linkedin", "facebook", "reddit", "threads",
 ]);
 
 /** Brand tokens come from the domain, not the title — the domain is short and stable. */
@@ -216,7 +218,11 @@ export function headline(s: Positioning, domain: string): string {
   const words = hero.split(" ");
   let i = 0;
   // Capped, so a tagline that legitimately contains the product name is never eaten whole.
-  while (i < words.length && i < 6 && isBrandish(words[i], brand)) i++;
+  // "the" only counts inside a nav run ("Get the App"), never as a tagline's first word.
+  const navAt = (j: number) =>
+    isBrandish(words[j], brand) ||
+    (words[j]?.toLowerCase() === "the" && i > 0 && j + 1 < words.length && isBrandish(words[j + 1], brand));
+  while (i < words.length && i < 10 && navAt(i)) i++;
 
   const rest = words.slice(i).join(" ").trim();
   return clip(rest.length > 8 ? rest : hero, HEADLINE_MAX);

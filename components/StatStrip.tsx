@@ -1,6 +1,7 @@
 import type { Report } from "@/lib/report";
 import { cadence, growthChange } from "@/lib/words";
 import { duration, fmtInt, monthYear } from "@/lib/text";
+import { preLaunchAnchor } from "@/lib/brief";
 
 /**
  * The numbers a founder asks first, as one metric row: a single surface divided into cells, the
@@ -22,7 +23,13 @@ function stats(r: Report): Stat[] {
 
   out.push(
     i.pre_launch_days !== null
-      ? { label: "Before launch", value: duration(i.pre_launch_days), note: "public before the app came out" }
+      ? {
+          label: "Before launch",
+          value: duration(i.pre_launch_days),
+          note: preLaunchAnchor(i, r.events)?.source === "rdap"
+            ? "domain registered before the app came out"
+            : "public before the app came out",
+        }
       : { label: "Launched", value: i.launch_date ? monthYear(i.launch_date) : "—", note: "on the App Store" },
   );
   if (latest) {

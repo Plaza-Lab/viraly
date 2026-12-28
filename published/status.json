@@ -1,0 +1,845 @@
+{
+ "recorded_at": "2026-12-28",
+ "app": {
+  "ios_id": "6596771144",
+  "name": "status - sims but social media",
+  "domain": "statusai.com",
+  "play_id": "link.socialai.app",
+  "play_id_source": "assetlinks.json",
+  "developer": "WishRoll Inc.",
+  "released": "2024-10-21",
+  "founder": null,
+  "founder_source": null,
+  "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cd/0e/c6/cd0ec6c3-080e-7290-2ba5-3af7ec843955/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+  "store_url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+  "handles": {
+   "x": "thestatusai"
+  }
+ },
+ "events": [
+  {
+   "date": "2022-09-08",
+   "kind": "product_change",
+   "title": "Domain statusai.com registered",
+   "source": "rdap",
+   "by": null,
+   "by_founder": true,
+   "url": "https://rdap.org/domain/statusai.com",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-21",
+   "kind": "launch",
+   "title": "iOS app released on the App Store",
+   "source": "itunes",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-10-21",
+   "kind": "product_change",
+   "title": "Version 1.0 released",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20241113222951/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2024-11-20",
+   "kind": "product_change",
+   "title": "Version 1.1.0: add your scenario's lore to the universe description.",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250108193222/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-02-12",
+   "kind": "product_change",
+   "title": "Version 1.2.0: its finally available to everyone now.",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250218221348/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-03-05",
+   "kind": "product_change",
+   "title": "Version 1.3.0 released",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250326193939/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-03-17",
+   "kind": "product_change",
+   "title": "Play installs passed 1,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20250317120348/https://play.google.com/store/apps/details?id=link.socialai.app",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-03-25",
+   "kind": "product_change",
+   "title": "First archived: “Status - sims but social media | Status”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250325183743/https://www.statusai.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-03-26",
+   "kind": "product_change",
+   "title": "Freemium — 6 plans: $0.99, $3.49, $7.99, $17.99, $35.99, $99.99",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250326193939/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-02",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Post like you&#x27;re the main character Live your dream life on Status. Get…”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250402174552/https://statusai.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-04-07",
+   "kind": "product_change",
+   "title": "Version 1.4.0 released",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250423205310/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-09",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Post like you&#x27;re the main character Live your dream life on Status Fame…”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250609193204/https://www.statusai.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-06-12",
+   "kind": "own_content",
+   "title": "Published documentation or help",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/statusai.com*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-06-16",
+   "kind": "own_content",
+   "title": "We Just Hit 2.5 Million Users • Status Blog",
+   "source": "blog",
+   "by": "status - sims but social media",
+   "by_founder": true,
+   "url": "https://www.statusai.com/blog/status-is-now-2.5m-members",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-19",
+   "kind": "own_content",
+   "title": "Top 10 Fandoms on Status AI • Status Blog",
+   "source": "blog",
+   "by": "status - sims but social media",
+   "by_founder": true,
+   "url": "https://www.statusai.com/blog/top-10-fandoms-on-statusai",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-06-20",
+   "kind": "own_content",
+   "title": "Introducing Multiplayer on Status AI • Status Blog",
+   "source": "blog",
+   "by": "status - sims but social media",
+   "by_founder": true,
+   "url": "https://www.statusai.com/blog/introducing-multiplayer-on-status-ai",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-07-03",
+   "kind": "product_change",
+   "title": "Version 1.6.0 released",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250709122210/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-07-03",
+   "kind": "own_content",
+   "title": "Character.AI vs StatusAI • Status Blog",
+   "source": "blog",
+   "by": "status - sims but social media",
+   "by_founder": true,
+   "url": "https://www.statusai.com/blog/status-ai-vs-characterai",
+   "number": null,
+   "date_exact": true
+  },
+  {
+   "date": "2025-07-10",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Status AI Game • Official Website”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20250710110545/https://www.statusai.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2025-07-10",
+   "kind": "own_content",
+   "title": "Started publishing content (4 pages archived)",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/statusai.com*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-02-18",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260218194448/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-06-04",
+   "kind": "product_change",
+   "title": "Positioning changed to: “Status - Sims but Social Media”",
+   "source": "wayback",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260604221333/https://www.statusai.com/",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-06-04",
+   "kind": "own_content",
+   "title": "Published a press kit",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/statusai.com*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-07-12",
+   "kind": "aso",
+   "title": "App Store description rewritten",
+   "source": "appstore",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://web.archive.org/web/20260712153233/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-10-24",
+   "kind": "own_content",
+   "title": "Launched an affiliate or creator programme",
+   "source": "structure",
+   "by": null,
+   "by_founder": true,
+   "url": "https://web.archive.org/web/*/statusai.com*",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-20",
+   "kind": "product_change",
+   "title": "Play installs passed 5,000,000+",
+   "source": "playstore",
+   "by": null,
+   "by_founder": false,
+   "url": "https://web.archive.org/web/20261220033648/https://play.google.com/store/apps/details?id=link.socialai.app",
+   "number": null,
+   "date_exact": false
+  },
+  {
+   "date": "2026-12-24",
+   "kind": "product_change",
+   "title": "Version 1.9.72 released",
+   "source": "itunes",
+   "by": "WishRoll Inc.",
+   "by_founder": true,
+   "url": "https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144",
+   "number": null,
+   "date_exact": true
+  }
+ ],
+ "metrics": [
+  {
+   "date": "2024-07-15",
+   "metric": "site_pages",
+   "value": 1,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2024-11-13",
+   "metric": "ios_rating_count",
+   "value": 3025,
+   "url": "https://web.archive.org/web/20241113222951/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2024-11-13",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20241113222951/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-01-08",
+   "metric": "ios_rating_count",
+   "value": 4994,
+   "url": "https://web.archive.org/web/20250108193222/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-01-08",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250108193222/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-02-18",
+   "metric": "ios_rating_count",
+   "value": 6992,
+   "url": "https://web.archive.org/web/20250218221348/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-02-18",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250218221348/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-02-18",
+   "metric": "play_installs",
+   "value": "50,000+",
+   "url": "https://web.archive.org/web/20250218222529/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-02-18",
+   "metric": "play_rating_count",
+   "value": 7640,
+   "url": "https://web.archive.org/web/20250218222529/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-03-17",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250317120348/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-03-17",
+   "metric": "play_rating_count",
+   "value": 282000,
+   "url": "https://web.archive.org/web/20250317120348/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-03-26",
+   "metric": "ios_rating_count",
+   "value": 39765,
+   "url": "https://web.archive.org/web/20250326193939/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-03-26",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250326193939/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-04-02",
+   "metric": "site_pages",
+   "value": 2,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2025-04-23",
+   "metric": "ios_rating_count",
+   "value": 61602,
+   "url": "https://web.archive.org/web/20250423205310/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-04-23",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250423205310/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-05-17",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250517091942/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-05-17",
+   "metric": "play_rating_count",
+   "value": 327000,
+   "url": "https://web.archive.org/web/20250517091942/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-06-09",
+   "metric": "ios_rating_count",
+   "value": 80134,
+   "url": "https://web.archive.org/web/20250609140300/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-06-09",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250609140300/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-06-12",
+   "metric": "site_pages",
+   "value": 3,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2025-06-13",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250613190615/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-06-13",
+   "metric": "play_rating_count",
+   "value": 330000,
+   "url": "https://web.archive.org/web/20250613190615/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-07-09",
+   "metric": "ios_rating_count",
+   "value": 81337,
+   "url": "https://web.archive.org/web/20250709122210/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-07-09",
+   "metric": "ios_rating_avg",
+   "value": 4.8,
+   "url": "https://web.archive.org/web/20250709122210/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2025-07-10",
+   "metric": "site_pages",
+   "value": 20,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2025-07-21",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250721085401/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-07-21",
+   "metric": "play_rating_count",
+   "value": 335000,
+   "url": "https://web.archive.org/web/20250721085401/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-08-12",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250812153822/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-08-12",
+   "metric": "play_rating_count",
+   "value": 337000,
+   "url": "https://web.archive.org/web/20250812153822/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-09-05",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20250905115317/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-09-05",
+   "metric": "play_rating_count",
+   "value": 338000,
+   "url": "https://web.archive.org/web/20250905115317/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-10-01",
+   "metric": "site_pages",
+   "value": 29,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2025-11-16",
+   "metric": "site_pages",
+   "value": 30,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2025-11-22",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20251122171225/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2025-11-22",
+   "metric": "play_rating_count",
+   "value": 345000,
+   "url": "https://web.archive.org/web/20251122171225/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-02-07",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20260207164715/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-02-07",
+   "metric": "play_rating_count",
+   "value": 353000,
+   "url": "https://web.archive.org/web/20260207164715/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-02-18",
+   "metric": "ios_rating_count",
+   "value": 89569,
+   "url": "https://web.archive.org/web/20260218194448/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-02-18",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260218194448/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-03-06",
+   "metric": "ios_rating_count",
+   "value": 95915,
+   "url": "https://web.archive.org/web/20260306145537/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-03-06",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260306145537/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-04-08",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20260408180429/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-04-08",
+   "metric": "play_rating_count",
+   "value": 371000,
+   "url": "https://web.archive.org/web/20260408180429/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-04-17",
+   "metric": "ios_rating_count",
+   "value": 128800,
+   "url": "https://web.archive.org/web/20260417134030/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-04-17",
+   "metric": "ios_rating_avg",
+   "value": 4.7,
+   "url": "https://web.archive.org/web/20260417134030/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-05-05",
+   "metric": "ios_rating_count",
+   "value": 139089,
+   "url": "https://web.archive.org/web/20260505072527/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-05-05",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20260505072527/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-05-16",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20260516022508/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-05-16",
+   "metric": "play_rating_count",
+   "value": 377000,
+   "url": "https://web.archive.org/web/20260516022508/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-06-04",
+   "metric": "site_pages",
+   "value": 31,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2026-06-04",
+   "metric": "ios_rating_count",
+   "value": 154543,
+   "url": "https://web.archive.org/web/20260604221345/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-06-04",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20260604221345/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-07-06",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20260706150945/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-07-06",
+   "metric": "play_rating_count",
+   "value": 419000,
+   "url": "https://web.archive.org/web/20260706150945/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-07-12",
+   "metric": "ios_rating_count",
+   "value": 177212,
+   "url": "https://web.archive.org/web/20260712153233/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-07-12",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20260712153233/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_count",
+   "value": 187909,
+   "url": "https://web.archive.org/web/20260801091505/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-08-01",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20260801091505/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-08-11",
+   "metric": "site_pages",
+   "value": 32,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2026-08-19",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20260819102759/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-08-19",
+   "metric": "play_rating_count",
+   "value": 500000,
+   "url": "https://web.archive.org/web/20260819102759/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-09-09",
+   "metric": "ios_rating_count",
+   "value": 196070,
+   "url": "https://web.archive.org/web/20260909182700/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-09-09",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20260909182700/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-10-03",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20261003203031/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-10-03",
+   "metric": "play_rating_count",
+   "value": 550000,
+   "url": "https://web.archive.org/web/20261003203031/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-10-11",
+   "metric": "ios_rating_count",
+   "value": 203142,
+   "url": "https://web.archive.org/web/20261011212224/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-10-11",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20261011212224/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-10-24",
+   "metric": "site_pages",
+   "value": 33,
+   "url": "https://web.archive.org/web/*/statusai.com*"
+  },
+  {
+   "date": "2026-11-13",
+   "metric": "play_installs",
+   "value": "1,000,000+",
+   "url": "https://web.archive.org/web/20261113160134/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-11-13",
+   "metric": "play_rating_count",
+   "value": 587000,
+   "url": "https://web.archive.org/web/20261113160134/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-11-22",
+   "metric": "ios_rating_count",
+   "value": 211137,
+   "url": "https://web.archive.org/web/20261122112452/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-11-22",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20261122112452/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-12-14",
+   "metric": "ios_rating_count",
+   "value": 211391,
+   "url": "https://web.archive.org/web/20261214051621/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-12-14",
+   "metric": "ios_rating_avg",
+   "value": 4.6,
+   "url": "https://web.archive.org/web/20261214051621/https://apps.apple.com/us/app/status-sims-but-social-media/id6596771144"
+  },
+  {
+   "date": "2026-12-20",
+   "metric": "play_installs",
+   "value": "5,000,000+",
+   "url": "https://web.archive.org/web/20261220033648/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-12-20",
+   "metric": "play_rating_count",
+   "value": 637000,
+   "url": "https://web.archive.org/web/20261220033648/https://play.google.com/store/apps/details?id=link.socialai.app"
+  },
+  {
+   "date": "2026-12-28",
+   "metric": "ios_rating_count",
+   "value": 211894,
+   "url": "https://itunes.apple.com/lookup?id=6596771144&country=us"
+  }
+ ],
+ "coverage": [
+  {
+   "source": "appstore",
+   "status": "ok",
+   "note": "18 captures, sampled 18, 18 rating points, 64 releases seen (6 feature releases shown), 4 captures with a legible price catalogue · 19/19 cached"
+  },
+  {
+   "source": "blog",
+   "status": "ok",
+   "note": "4 posts in sitemap, 4 dated · 5/5 cached"
+  },
+  {
+   "source": "github",
+   "status": "blocked",
+   "note": "no github handle resolved"
+  },
+  {
+   "source": "hackernews",
+   "status": "empty",
+   "note": "no HN submissions mention statusai.com (24 unrelated hits dropped) · 1/1 cached"
+  },
+  {
+   "source": "itunes",
+   "status": "ok",
+   "note": "2 events, 1 metrics"
+  },
+  {
+   "source": "playstore",
+   "status": "ok",
+   "note": "17 captures, sampled 16, 16 install readings · 18/18 cached"
+  },
+  {
+   "source": "podcast",
+   "status": "empty",
+   "note": "2 search hits, 0 mention \"statusai\", 2 unrelated · 1/1 cached"
+  },
+  {
+   "source": "rdap",
+   "status": "ok",
+   "note": "registered 2022-09-08 · 1/1 cached"
+  },
+  {
+   "source": "structure",
+   "status": "ok",
+   "note": "387 archived URLs, 33 pages, 4 structural events, 0/15 live pages now 404 · 14/17 cached"
+  },
+  {
+   "source": "tiktok",
+   "status": "blocked",
+   "note": "no tiktok handle resolved"
+  },
+  {
+   "source": "wayback",
+   "status": "ok",
+   "note": "20 captures, sampled 20, 5 positioning changes, 1 archive notices skipped · 21/21 cached"
+  }
+ ]
+}

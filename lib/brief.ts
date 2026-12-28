@@ -56,6 +56,21 @@ export function readingSpacing(days: number | null): string {
   return days === null ? "our snapshots are sparse" : `our snapshots are about ${duration(days)} apart`;
 }
 
+/**
+ * The trace the pre-launch span was measured from: a domain registration (`rdap`) or the first
+ * archived page (`wayback`). Only the second makes the product "public" — a bought domain is not.
+ */
+export function preLaunchAnchor(
+  insights: Pick<Insights, "pre_launch_days" | "launch_date">,
+  events: readonly Event[],
+): Event | undefined {
+  if (insights.pre_launch_days === null || !insights.launch_date) return undefined;
+  return events.find(
+    (e) => (e.source === "rdap" || e.source === "wayback") && e.by_founder &&
+      daysBetween(e.date, insights.launch_date!) === insights.pre_launch_days,
+  );
+}
+
 export function buildBrief(
   name: string,
   events: Event[],
@@ -70,16 +85,18 @@ export function buildBrief(
   if (insights.pre_launch_days !== null && insights.launch_date) {
     // Name the trace the span was actually measured from — it used to say "the domain was
     // registered X" while measuring from an older archived page.
-    const anchor = evs.find(
-      (e) => (e.source === "rdap" || e.source === "wayback") && e.by_founder &&
-        daysBetween(e.date, insights.launch_date!) === insights.pre_launch_days,
-    );
+    const anchor = preLaunchAnchor(insights, evs);
     const from = anchor?.source === "rdap"
       ? `the domain was registered on ${longDate(anchor.date)}`
       : anchor ? `the website first shows up on ${longDate(anchor.date)}` : "the website was already live";
+    // A registered domain is not a public product: Status AI's domain predates its first archived
+    // page by 2½ years, and "public for 2 years" was false. Only a captured page earns "public".
     paragraphs.push(
-      `${name} was public for ${duration(insights.pre_launch_days)} before the app came out: ` +
-        `${from}, and the app launched on ${longDate(insights.launch_date)}.`,
+      anchor?.source === "rdap"
+        ? `${name}'s domain was registered on ${longDate(anchor.date)}, ` +
+            `${duration(insights.pre_launch_days)} before the app launched on ${longDate(insights.launch_date)}.`
+        : `${name} was public for ${duration(insights.pre_launch_days)} before the app came out: ` +
+            `${from}, and the app launched on ${longDate(insights.launch_date)}.`,
     );
   }
 
@@ -250,9 +267,12 @@ export function buildBrief(
         : m !== null && (m >= FACTOR || m <= 1 / FACTOR)
           ? `Growing ${growthChange(m)} lately`
           : plural(steps.length, "move") + " on record";
+  const preAnchor = preLaunchAnchor(insights, evs);
   const headline =
     insights.pre_launch_days !== null
-      ? `${duration(insights.pre_launch_days)} in public before launch. ${quiet}.`
+      ? preAnchor?.source === "rdap"
+        ? `Domain registered ${duration(insights.pre_launch_days)} before launch. ${quiet}.`
+        : `${duration(insights.pre_launch_days)} in public before launch. ${quiet}.`
       : `${quiet}.`;
 
   return { headline, paragraphs, caveat };

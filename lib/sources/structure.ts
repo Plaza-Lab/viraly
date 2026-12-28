@@ -30,7 +30,16 @@ export const structureCdxUrl = (domain: string) =>
   `&collapse=urlkey&fl=timestamp,original&limit=2000`;
 
 /** Files that are not pages. Counting them would make an icon refresh look like a content push. */
-const ASSET = /\.(png|jpe?g|gif|svg|webp|avif|ico|css|js|mjs|woff2?|ttf|eot|map|xml|txt|json|webmanifest|wasm|rss|atom|zip|pdf|mp4|webm)$/i;
+const ASSET_EXT = /\.(png|jpe?g|gif|svg|webp|avif|ico|css|js|mjs|woff2?|ttf|eot|map|xml|txt|json|webmanifest|wasm|rss|atom|zip|pdf|mp4|webm)$/i;
+
+/**
+ * Framework and API plumbing, not pages: `/_next/image`, `/_api/v1/access-tokens`, `/cdn-cgi/…`.
+ * Status AI's report said the team "took down" three of these — a site builder's internal routes.
+ */
+const PLUMBING = /^\/(_[^/]*|api|cdn-cgi|wp-json|wp-admin|wp-includes|wp-content)(\/|$)/i;
+
+/** Anything that is not a page a person reads. */
+const ASSET = { test: (path: string) => ASSET_EXT.test(path) || PLUMBING.test(path) };
 
 /**
  * Sections whose first appearance is a marketing decision worth dating.

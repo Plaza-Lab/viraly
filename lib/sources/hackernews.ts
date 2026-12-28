@@ -23,6 +23,28 @@ interface Hit {
   author?: string;
   points?: number;
   url?: string;
+  story_url?: string;
+}
+
+/**
+ * Algolia matches the domain as words, not as a host: `statusai.com` returned 24 hits, every one a
+ * status page ("Vercel Outage", "Slack Status") and none about the app. Keep a hit only when it
+ * links to the domain (or a subdomain) or names the domain in its title.
+ */
+export function aboutDomain(h: Hit, domain: string): boolean {
+  const d = domain.toLowerCase().replace(/^www\./, "");
+  for (const u of [h.url, h.story_url]) {
+    if (!u) continue;
+    try {
+      const host = new URL(u).hostname.toLowerCase().replace(/^www\./, "");
+      if (host === d || host.endsWith(`.${d}`)) return true;
+    } catch {
+      /* not a URL — fall through to the title */
+    }
+  }
+  const title = (h.title ?? h.story_title ?? "").toLowerCase();
+  const esc = d.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return new RegExp(`(^|[^a-z0-9.-])${esc}($|[^a-z0-9-])`).test(title);
 }
 
 export const hackernews: Source = {
@@ -34,7 +56,9 @@ export const hackernews: Source = {
   async collect(app, ctx: Ctx): Promise<SourceResult> {
     const domain = app.domain!;
     try {
-      const { hits } = JSON.parse(await ctx.fetchText(hnSearchUrl(domain))) as { hits: Hit[] };
+      const { hits: raw } = JSON.parse(await ctx.fetchText(hnSearchUrl(domain))) as { hits: Hit[] };
+      const hits = raw.filter((h) => aboutDomain(h, domain));
+      const dropped = raw.length - hits.length;
 
       const events: Event[] = hits
         .filter((h) => h.created_at && (h.title || h.story_title))
@@ -56,8 +80,8 @@ export const hackernews: Source = {
         events,
         metrics: [],
         coverage: events.length
-          ? { status: "ok", note: `${events.length} hits for ${domain}` }
-          : { status: "empty", note: `no HN submissions mention ${domain}` },
+          ? { status: "ok", note: `${events.length} hits for ${domain}${dropped ? ` (${dropped} unrelated dropped)` : ""}` }
+          : { status: "empty", note: `no HN submissions mention ${domain}${dropped ? ` (${dropped} unrelated hits dropped)` : ""}` },
       };
     } catch (err) {
       return {

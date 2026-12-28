@@ -156,3 +156,22 @@ describe("archive interstitials", () => {
     assert.equal(looksLikeInterstitial("Some Product", long), false);
   });
 });
+
+describe("headline behind a social nav bar", () => {
+  test("peels About / Twitter / Discord / Get the App off the front of the copy", () => {
+    // statusai.com's positioning read "About Twitter Discord Instagram Get the App Get App Post like…"
+    const h = headline(
+      { date: "2025-04-02", ts: "20250402000000", original: "https://statusai.com/", title: "Status",
+        hero: "About Twitter Discord Instagram Get the App Get App Post like you're the main character" } as never,
+      "statusai.com",
+    );
+    assert.equal(h, "Post like you're the main character");
+  });
+  test("a tagline starting with \"The\" keeps it", () => {
+    const h = headline(
+      { date: "2025-04-02", ts: "x", original: "x", title: "HabitKit", hero: "The habit tracker you can actually see" } as never,
+      "habitkit.app",
+    );
+    assert.equal(h, "The habit tracker you can actually see");
+  });
+});
