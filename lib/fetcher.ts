@@ -18,9 +18,18 @@ import { gunzipSync } from "node:zlib";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 
+export interface FetchOpts {
+  headers?: Record<string, string>;
+}
+
 export interface Ctx {
-  /** Fetch a URL as text. Throws on network failure or non-2xx. */
-  fetchText(url: string): Promise<string>;
+  /**
+   * Fetch a URL as text. Throws on network failure or non-2xx.
+   *
+   * `headers` is where credentials go. The URL is a cache key in Postgres and a fixture key on disk,
+   * so a token must never be part of it; headers are sent and then forgotten.
+   */
+  fetchText(url: string, opts?: FetchOpts): Promise<string>;
   /** The current date, injectable so golden output stays stable. */
   now(): Date;
   /**
@@ -102,7 +111,7 @@ export interface LiveOptions {
 export function liveCtx({ timeoutMs = 15_000, acquire, progress }: LiveOptions = {}): Ctx {
   const budgetFor = (host: string) => HOST_TIMEOUT_MS[host] ?? timeoutMs;
 
-  async function fetchOnce(url: string): Promise<string> {
+  async function fetchOnce(url: string, opts?: FetchOpts): Promise<string> {
     const host = new URL(url).host;
     // Global, cross-process. Two concurrent crawls must not 429 each other (PRD §9.9).
     if (acquire) await acquire(host);
@@ -112,6 +121,7 @@ export function liveCtx({ timeoutMs = 15_000, acquire, progress }: LiveOptions =
       headers: {
         accept: "application/json, text/javascript, */*",
         "user-agent": USER_AGENT,
+        ...opts?.headers,
       },
       cache: "no-store",
     });
@@ -125,9 +135,9 @@ export function liveCtx({ timeoutMs = 15_000, acquire, progress }: LiveOptions =
   }
 
   return {
-    async fetchText(url) {
+    async fetchText(url, opts) {
       try {
-        return await fetchOnce(url);
+        return await fetchOnce(url, opts);
       } catch (err) {
         // "The operation was aborted due to timeout" is useless in a coverage row — it names
         // neither the host nor what we were reading. Say both.

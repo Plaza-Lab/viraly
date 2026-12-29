@@ -88,12 +88,17 @@ describe("channel rules", () => {
     assert.equal(isBareRelease(ev({ title: "Version 1.2.0: Home Screen Widgets." })), false);
   });
 
-  test("paid ads say that nothing can see them yet", () => {
+  test("paid ads with no source say that nothing can see them yet", () => {
     // An empty source list is the report's cue to print "not looked", never "they ran no ads".
-    for (const c of ["meta_ads", "tiktok_ads", "search_ads", "other_ads"] as const) {
+    for (const c of ["tiktok_ads", "search_ads", "other_ads"] as const) {
       assert.deepEqual(CHANNELS[c].sources, [], c);
       assert.ok(CHANNELS[c].blind, `${c} says why`);
     }
+  });
+
+  test("Meta ads are read from the Ad Library (2026-12-29)", () => {
+    // Checkable now, so an unconfigured token makes them "didn't check", not "can't be seen".
+    assert.deepEqual(CHANNELS.meta_ads.sources, ["metaads"]);
   });
 
   test("an ad that doesn't name its platform is never guessed into Meta", () => {

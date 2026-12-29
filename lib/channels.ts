@@ -131,7 +131,8 @@ export const CHANNELS: Record<Channel, ChannelInfo> = {
   affiliates: { label: "Affiliates and referrals", family: "creators", sources: ["structure"] },
   press: { label: "Podcasts and press", family: "creators", sources: ["podcast"], one: "a podcast or article" },
 
-  meta_ads: { label: "Meta ads", family: "paid", sources: [], blind: "ad library not connected yet" },
+  // Meta's Ad Library only returns non-political ads that reached the EU (lib/sources/metaads.ts).
+  meta_ads: { label: "Meta ads", family: "paid", sources: ["metaads"], one: "an ad" },
   tiktok_ads: { label: "TikTok ads", family: "paid", sources: [], blind: "ad library not connected yet" },
   search_ads: { label: "Google / Apple search ads", family: "paid", sources: [], blind: "no public record" },
   other_ads: { label: "Other paid ads", family: "paid", sources: [], blind: "ad library not connected yet" },
@@ -187,7 +188,7 @@ export function channelOf(e: Event): Channel {
     case "mention":
       return "word_of_mouth";
     case "paid_ads":
-      // No source emits these yet. Each ad-library source must name its platform in the title;
+      // Each ad-library source must name its platform in the title;
       // anything that doesn't is "other", never guessed into Meta.
       if (/\b(meta|facebook|instagram)\b/i.test(e.title)) return "meta_ads";
       if (/\btiktok\b/i.test(e.title)) return "tiktok_ads";
@@ -234,6 +235,7 @@ export const SOURCE_NAMES: Partial<Record<SourceId, string>> = {
   producthunt: "Product Hunt",
   reddit: "Reddit",
   tiktok: "archived TikTok profile",
+  metaads: "Meta Ad Library",
 };
 
 /**

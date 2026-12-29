@@ -33,7 +33,8 @@ export type SourceId =
   | "github"
   | "rdap"
   | "structure"
-  | "tiktok";
+  | "tiktok"
+  | "metaads";
 
 /**
  * Accounts belonging to the product or its founder.

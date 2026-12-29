@@ -12,9 +12,9 @@
     "record": "node scripts/record.ts",
     "golden": "node scripts/golden.ts",
     "test:db": "node --test \"tests/db/*.test.ts\"",
-    "worker": "node worker/index.ts",
+    "worker": "node --env-file-if-exists=.env.local worker/index.ts",
     "queue": "node scripts/queue.ts",
-    "batch": "node scripts/batch.ts",
+    "batch": "node --env-file-if-exists=.env.local scripts/batch.ts",
     "publish": "node scripts/publish.ts",
     "audit": "node scripts/audit-reports.ts"
   },

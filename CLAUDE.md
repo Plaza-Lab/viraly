@@ -144,6 +144,14 @@ not a rewrite.
   identity, events, metrics and coverage; `lib/library.ts` rebuilds each report at build time. A
   reading-logic change therefore reaches every published report on the next build — and a report
   that starts failing its checks drops out of the library until fixed.
+- **API keys travel in headers, never URLs.** A URL is a cache key in Postgres and a fixture key
+  on disk, so a token in one is a leaked credential. Pass it via `ctx.fetchText(url, { headers })`,
+  strip `access_token` from any paging URL the API echoes back (`stripToken` in `metaads.ts`), and
+  declare the variable in the source's `needsEnv` so a missing key is `blocked`, not `failed`.
+  `npm run worker` and `npm run batch` load `.env.local`.
+- **Meta's Ad Library only shows non-political ads that reached the EU.** An app that advertised
+  only in the US looks the same as one that never advertised: `empty` says so. Creator "paid
+  partnership" posts are not in the API at all. Set `META_ACCESS_TOKEN` in `.env.local`.
 - `npm run record` is incremental — it skips URLs already in the manifest. Use `--force` to redo all,
   and think twice: that is 24 archive.org fetches. Enumeration is cache-first: the six indexes it
   reads to decide what to sample come off disk when already recorded, so adding one fixture no

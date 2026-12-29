@@ -73,7 +73,8 @@ demoMetrics.push(...resolved.metrics);
 demoCoverage.push({ ...resolved.coverage, source: "itunes" });
 
 for (const source of SOURCES) {
-  const missing = missingNeeds(source, DEMO_APP);
+  // An empty env: the golden output must not depend on which API keys this machine has.
+  const missing = missingNeeds(source, DEMO_APP, {});
   if (missing.length) {
     demoCoverage.push({ source: source.id, status: "blocked", note: `missing ${missing.join(", ")}` });
     continue;

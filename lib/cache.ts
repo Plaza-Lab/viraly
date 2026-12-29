@@ -57,7 +57,7 @@ export interface CacheStats {
 export function cachedCtx(inner: Ctx, stats: CacheStats, sql: postgres.Sql = db()): Ctx {
   return {
     ...inner,
-    async fetchText(url) {
+    async fetchText(url, opts) {
       const ttl = ttlFor(url);
 
       try {
@@ -74,7 +74,7 @@ export function cachedCtx(inner: Ctx, stats: CacheStats, sql: postgres.Sql = db(
         // Cache unavailable — fetch it.
       }
 
-      const body = await inner.fetchText(url);
+      const body = await inner.fetchText(url, opts);
       stats.misses++;
 
       try {

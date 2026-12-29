@@ -46,9 +46,11 @@ describe("lanes — every family drawn, including the ones we can't see", () => 
   });
 
   test("an empty paid-ads lane says we can't see ads, not that they ran none", () => {
+    // Every paid channel is named as blind or unchecked — none silently drops out of the lane.
     const paid = lane("paid");
     assert.equal(paid.chips.length, 0);
-    assert.ok(paid.blind.includes("Meta ads"));
+    assert.ok(paid.unchecked.includes("Meta ads"), "Meta ads: source exists, not run for the demo");
+    assert.ok(paid.blind.includes("TikTok ads"));
   });
 
   test("the blog post followed by faster growth is the filled chip", () => {

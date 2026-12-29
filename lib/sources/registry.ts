@@ -17,6 +17,7 @@ import { podcast } from "./podcast.ts";
 import { rdap } from "./rdap.ts";
 import { structure } from "./structure.ts";
 import { tiktok } from "./tiktok.ts";
+import { metaads } from "./metaads.ts";
 
 export interface SourceResult {
   events: Event[];
@@ -38,6 +39,11 @@ export interface Source {
   needs?: (keyof AppIdentity)[];
   /** A handle this source cannot work without, e.g. `github`. Same semantics as `needs`. */
   needsHandle?: keyof Handles;
+  /**
+   * Environment variables this source cannot work without — an API key. Missing → `blocked`, same
+   * as a missing identity field: an unconfigured key says nothing about the app.
+   */
+  needsEnv?: string[];
   collect(app: AppIdentity, ctx: Ctx): Promise<SourceResult>;
 }
 
@@ -45,15 +51,20 @@ export interface Source {
  * Queued sources. iTunes is deliberately absent: it is the *resolver*, runs synchronously at crawl
  * creation, and its events come free with the identity lookup.
  */
-export const SOURCES: Source[] = [rdap, wayback, structure, appstore, playstore, blog, podcast, github, hackernews, tiktok];
+export const SOURCES: Source[] = [rdap, wayback, structure, appstore, playstore, blog, podcast, github, hackernews, tiktok, metaads];
 
 export function sourceById(id: string): Source | undefined {
   return SOURCES.find((s) => s.id === id);
 }
 
 /** Which prerequisites are missing for this source, if any. */
-export function missingNeeds(s: Source, app: AppIdentity): string[] {
+export function missingNeeds(
+  s: Source,
+  app: AppIdentity,
+  env: Record<string, string | undefined> = process.env,
+): string[] {
   const missing: string[] = (s.needs ?? []).filter((k) => !app[k]);
   if (s.needsHandle && !app.handles?.[s.needsHandle]) missing.push(`${s.needsHandle} handle`);
+  for (const k of s.needsEnv ?? []) if (!env[k]) missing.push(`${k} (not configured)`);
   return missing;
 }

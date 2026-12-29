@@ -1158,6 +1158,11 @@
       "source": "tiktok",
       "status": "blocked",
       "note": "missing tiktok handle"
+    },
+    {
+      "source": "metaads",
+      "status": "blocked",
+      "note": "missing META_ACCESS_TOKEN (not configured)"
     }
   ]
 }
